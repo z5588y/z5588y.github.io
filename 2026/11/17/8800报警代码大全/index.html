@@ -1,0 +1,4585 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="keywords" content="Hexo Theme Keep">
+    <meta name="description" content="Hexo Theme Keep">
+    <meta name="author" content="zoyo">
+    
+    <title>
+        
+            8800报警代码大全 |
+        
+        zoyo
+    </title>
+    
+<link rel="stylesheet" href="/css/style.css">
+
+    
+        <link rel="shortcut icon" href="/images/logo.svg">
+    
+    
+<link rel="stylesheet" href="/font/css/fontawesome.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/regular.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/solid.min.css">
+
+    
+<link rel="stylesheet" href="/font/css/brands.min.css">
+
+    
+    <script class="keep-theme-configurations">
+    const KEEP = window.KEEP || {}
+    KEEP.hexo_config = {"hostname":"znvv.beer","root":"/","language":"zh-CN","path":"search.json"}
+    KEEP.theme_config = {"base_info":{"primary_color":"#0066cc","title":"zoyo","author":"zoyo","avatar":"/images/avatar.svg","logo":"/images/logo.svg","favicon":"/images/logo.svg"},"menu":{"home":"/                      || fa-solid fa-home","archives":"/archives          || fa-solid fa-box-archive","tags":"/tags                  || fa-solid fa-tags","categories":"/categories      || fa-solid fa-layer-group","links":"/links                || fa-solid fa-link","photos":"/photos              || fa-solid fa-image","tools":"/tools                || fa-solid fa-tools","about":"/about                || fa-solid fa-user-graduate"},"first_screen":{"enable":true,"background_img":"/images/photos/img-1.png","background_img_dark":"/images/bg.svg","description":"又菜又爱玩的数码小菜鸡。","hitokoto":false},"social_contact":{"enable":false,"links":{"email":"379349182@qq.com"}},"scroll":{"progress_bar":true,"percent":true,"hide_header":true},"home":{"announcement":null,"category":true,"tag":true,"post_datetime":"updated","post_datetime_format":"YYYY-MM-DD HH:mm"},"post":{"author_badge":{"enable":true,"level_badge":false,"custom_badge":["炼气","筑基","结丹","元婴","化神"]},"word_count":{"wordcount":true,"min2read":false},"datetime_format":"YYYY-MM-DD HH:mm:ss","copyright_info":false,"share":false,"reward":{"enable":false,"img_link":null,"text":null,"icon":null}},"code_block":{"tools":{"enable":true,"style":"mac"},"highlight_theme":"obsidian"},"toc":{"enable":true,"number":true,"expand_all":false,"init_open":true,"layout":"left"},"website_count":{"busuanzi_count":{"enable":true,"site_uv":true,"site_pv":false,"page_pv":true}},"local_search":{"enable":true,"preload":true},"comment":{"enable":false,"use":"valine","valine":{"appid":null,"appkey":null,"server_urls":null,"placeholder":null},"gitalk":{"github_id":null,"github_admins":null,"repository":null,"client_id":null,"client_secret":null,"proxy":null},"twikoo":{"env_id":null,"region":null,"version":"1.6.39"},"waline":{"server_url":null,"reaction":false,"version":"3.3.2"},"giscus":{"repo":null,"repo_id":null,"category":"Announcements","category_id":null,"reactions_enabled":false},"artalk":{"server":null},"disqus":{"shortname":null}},"rss":{"enable":true},"lazyload":{"enable":true},"cdn":{"enable":false,"provider":"cdnjs"},"pjax":{"enable":true},"footer":{"since":2020,"word_count":true,"site_deploy":{"enable":true,"provider":"github","url":null},"record":{"enable":false,"list":[{"code":null,"link":null}]}},"inject":{"enable":false,"css":[null],"js":[null]},"root":"","source_data":{"links":[{"title":"朋友们 1"},{"name":"XPoet","link":"https://xpoet.cn","description":"懒惰是程序员第一生产力","avatar":"https://xpoet.cn/images/avatar.png"},{"name":"不知名艺术家","link":"https://jinzhanqi.com/","description":"love artist, love code.","avatar":"https://s3.ax1x.com/2020/11/17/DVvkB4.jpg"},{"name":"战国时代","link":"https://jinzhanqi.com/","description":"love artist, love code.","avatar":"https://s3.ax1x.com/2020/11/17/DVvkB4.jpg"},{"name":"百家","link":"https://jinzhanqi.com/","description":"love artist, love code.","avatar":"https://s3.ax1x.com/2020/11/17/DVvkB4.jpg"},{"title":"兄弟们 1"},{"name":"XPoet","link":"https://xpoet.cn","description":"懒惰是程序员第一生产力","avatar":"https://xpoet.cn/images/avatar.png"},{"name":"不知名艺术家","link":"https://jinzhanqi.com/","description":"love artist, love code.","avatar":"https://s3.ax1x.com/2020/11/17/DVvkB4.jpg"},{"name":"战国时代","link":"https://jinzhanqi.com/","description":"love artist, love code.","avatar":"https://s3.ax1x.com/2020/11/17/DVvkB4.jpg"},{"name":"百家","link":"https://jinzhanqi.com/","description":"love artist, love code.","avatar":"https://s3.ax1x.com/2020/11/17/DVvkB4.jpg"}],"photos":[{"url":"https://gratisography.com/wp-content/uploads/2024/11/gratisography-cool-sphere-1170x780.jpg","name":"XPoet"},{"url":"/images/photos/img-1.png","name":"img1"},{"url":"/images/photos/img-2.png","name":"img2"},{"url":"/images/photos/img-3.png","name":"img3"},{"url":"/images/photos/img-4.png","name":"img4"},{"url":"/images/photos/img-5.png","name":"img5"},{"url":"/images/photos/img-6.png","name":"img6"},{"url":"/images/photos/img-7.png","name":"img7"},{"url":"/images/photos/img-8.png","name":"img8"},{"url":"/images/photos/img-9.png","name":"img9"},"......","......"],"tools":[{"category":"聊天 AI","anchorId":"JUU4JTgxJThBJUU1JUE0JUE5JTIwQUk0"},{"name":"ChatGPT","link":"https://chat.openai.com/","description":"OpenAI 旗下 AI 聊天对话工具","image":"https://th.bing.com/th/id/OIP.MzrxU931LdalpNUB95M3iwHaHa?rs=1&pid=ImgDetMain"},{"name":"Gemini","link":"https://gemini.google.com/app","description":"Google 旗下 AI 聊天对话工具","image":"https://img.freepik.com/premium-vector/zodiac-sign-gemini-isolated-vector-icon-zodiac-symbol-with-starry-gradient-design_502651-116.jpg"},{"name":"通义千问","link":"https://tongyi.aliyun.com/","description":"阿里云 旗下 AI 聊天对话工具","image":"https://th.bing.com/th/id/OIP.enWbfx_DhIxTjE4AmtwQ4gHaHa?rs=1&pid=ImgDetMain"},{"category":"绘画 AI","anchorId":"JUU3JUJCJTk4JUU3JTk0JUJCJTIwQUk4"},{"name":"ChatGPT","link":"https://chat.openai.com/","description":"OpenAI 旗下 AI 聊天对话工具","image":"/images/tools/chatgpt.svg"},{"name":"Gemini","link":"https://gemini.google.com/app","description":"Google 旗下 AI 聊天对话工具","image":"/images/tools/gemini.svg"},{"name":"通义千问","link":"https://tongyi.aliyun.com/","description":"阿里云 旗下 AI 聊天对话工具","image":"https://th.bing.com/th/id/OIP.enWbfx_DhIxTjE4AmtwQ4gHaHa?rs=1&pid=ImgDetMain"},"......"]},"version":"4.2.5"}
+    KEEP.language_ago = {"second":"%s 秒前","minute":"%s 分钟前","hour":"%s 小时前","day":"%s 天前","week":"%s 周前","month":"%s 个月前","year":"%s 年前"}
+    KEEP.language_code_block = {"copy":"复制代码","copied":"已复制","fold":"折叠代码块","folded":"已折叠"}
+    KEEP.language_copy_copyright = {"copy":"复制版权信息","copied":"已复制","title":"原文标题","author":"原文作者","link":"原文链接"}
+  </script>
+<meta name="generator" content="Hexo 7.3.0"><style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style><link rel="alternate" href="/atom.xml" title="Hexo" type="application/atom+xml">
+</head>
+
+
+<body>
+<div class="progress-bar-container">
+    
+        <span class="scroll-progress-bar"></span>
+    
+
+    
+        <span class="pjax-progress-bar"></span>
+        <i class="pjax-progress-icon fas fa-circle-notch fa-spin"></i>
+    
+</div>
+
+
+
+<main class="page-container border-box">
+    <!-- home first screen  -->
+    
+
+    <!-- page content -->
+    <div class="page-main-content border-box">
+        <div class="page-main-content-top">
+            
+<header class="header-wrapper">
+
+    <div class="border-box header-content">
+        <div class="left flex-start border-box">
+            
+                <a class="logo-image border-box" href="/">
+                    <img src="/images/logo.svg">
+                </a>
+            
+            <a class="site-name border-box" href="/">
+               zoyo
+            </a>
+        </div>
+
+        <div class="right border-box">
+            <div class="pc border-box">
+                <ul class="menu-list border-box">
+                    
+                        
+                        <li class="menu-item flex-start border-box">
+                            <a class="menu-text-color border-box" href="/">
+                                
+                                    <i class="menu-text-color menu-icon fa-solid fa-home"></i>
+                                
+                                首页
+                                
+                            </a>
+                            
+                        </li>
+                    
+                        
+                        <li class="menu-item flex-start border-box">
+                            <a class="menu-text-color border-box" href="/archives">
+                                
+                                    <i class="menu-text-color menu-icon fa-solid fa-box-archive"></i>
+                                
+                                归档
+                                
+                            </a>
+                            
+                        </li>
+                    
+                        
+                        <li class="menu-item flex-start border-box">
+                            <a class="menu-text-color border-box" href="/tags">
+                                
+                                    <i class="menu-text-color menu-icon fa-solid fa-tags"></i>
+                                
+                                标签
+                                
+                            </a>
+                            
+                        </li>
+                    
+                        
+                        <li class="menu-item flex-start border-box">
+                            <a class="menu-text-color border-box" href="/categories">
+                                
+                                    <i class="menu-text-color menu-icon fa-solid fa-layer-group"></i>
+                                
+                                分类
+                                
+                            </a>
+                            
+                        </li>
+                    
+                        
+                        <li class="menu-item flex-start border-box">
+                            <a class="menu-text-color border-box" href="/links">
+                                
+                                    <i class="menu-text-color menu-icon fa-solid fa-link"></i>
+                                
+                                友链
+                                
+                            </a>
+                            
+                        </li>
+                    
+                        
+                        <li class="menu-item flex-start border-box">
+                            <a class="menu-text-color border-box" href="/photos">
+                                
+                                    <i class="menu-text-color menu-icon fa-solid fa-image"></i>
+                                
+                                相册
+                                
+                            </a>
+                            
+                        </li>
+                    
+                        
+                        <li class="menu-item flex-start border-box">
+                            <a class="menu-text-color border-box" href="/tools">
+                                
+                                    <i class="menu-text-color menu-icon fa-solid fa-tools"></i>
+                                
+                                工具
+                                
+                            </a>
+                            
+                        </li>
+                    
+                        
+                        <li class="menu-item flex-start border-box">
+                            <a class="menu-text-color border-box" href="/about">
+                                
+                                    <i class="menu-text-color menu-icon fa-solid fa-user-graduate"></i>
+                                
+                                关于
+                                
+                            </a>
+                            
+                        </li>
+                    
+                    
+                        <li class="menu-item search search-popup-trigger">
+                            <i class="menu-text-color fas search fa-search"></i>
+                        </li>
+                    
+                </ul>
+            </div>
+            <div class="mobile border-box flex-start">
+                
+                    <div class="icon-item search search-popup-trigger"><i class="fas fa-search"></i></div>
+                
+                <div class="icon-item menu-bar">
+                    <div class="menu-bar-middle"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="header-drawer">
+        <ul class="drawer-menu-list border-box">
+            
+                
+                <li class="drawer-menu-item border-box not-sub-menu">
+                    <label class="drawer-menu-label border-box">
+                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/">
+                            
+                                <span class="menu-icon-wrap border-box flex-center">
+                                    <i class="drawer-menu-text-color menu-icon fa-solid fa-home"></i>
+                                </span>
+                            
+                            首页
+                        </a>
+                        
+                    </label>
+                    
+                </li>
+            
+                
+                <li class="drawer-menu-item border-box not-sub-menu">
+                    <label class="drawer-menu-label border-box">
+                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/archives">
+                            
+                                <span class="menu-icon-wrap border-box flex-center">
+                                    <i class="drawer-menu-text-color menu-icon fa-solid fa-box-archive"></i>
+                                </span>
+                            
+                            归档
+                        </a>
+                        
+                    </label>
+                    
+                </li>
+            
+                
+                <li class="drawer-menu-item border-box not-sub-menu">
+                    <label class="drawer-menu-label border-box">
+                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/tags">
+                            
+                                <span class="menu-icon-wrap border-box flex-center">
+                                    <i class="drawer-menu-text-color menu-icon fa-solid fa-tags"></i>
+                                </span>
+                            
+                            标签
+                        </a>
+                        
+                    </label>
+                    
+                </li>
+            
+                
+                <li class="drawer-menu-item border-box not-sub-menu">
+                    <label class="drawer-menu-label border-box">
+                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/categories">
+                            
+                                <span class="menu-icon-wrap border-box flex-center">
+                                    <i class="drawer-menu-text-color menu-icon fa-solid fa-layer-group"></i>
+                                </span>
+                            
+                            分类
+                        </a>
+                        
+                    </label>
+                    
+                </li>
+            
+                
+                <li class="drawer-menu-item border-box not-sub-menu">
+                    <label class="drawer-menu-label border-box">
+                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/links">
+                            
+                                <span class="menu-icon-wrap border-box flex-center">
+                                    <i class="drawer-menu-text-color menu-icon fa-solid fa-link"></i>
+                                </span>
+                            
+                            友链
+                        </a>
+                        
+                    </label>
+                    
+                </li>
+            
+                
+                <li class="drawer-menu-item border-box not-sub-menu">
+                    <label class="drawer-menu-label border-box">
+                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/photos">
+                            
+                                <span class="menu-icon-wrap border-box flex-center">
+                                    <i class="drawer-menu-text-color menu-icon fa-solid fa-image"></i>
+                                </span>
+                            
+                            相册
+                        </a>
+                        
+                    </label>
+                    
+                </li>
+            
+                
+                <li class="drawer-menu-item border-box not-sub-menu">
+                    <label class="drawer-menu-label border-box">
+                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/tools">
+                            
+                                <span class="menu-icon-wrap border-box flex-center">
+                                    <i class="drawer-menu-text-color menu-icon fa-solid fa-tools"></i>
+                                </span>
+                            
+                            工具
+                        </a>
+                        
+                    </label>
+                    
+                </li>
+            
+                
+                <li class="drawer-menu-item border-box not-sub-menu">
+                    <label class="drawer-menu-label border-box">
+                        <a class="drawer-menu-text-color left-side flex-start border-box" href="/about">
+                            
+                                <span class="menu-icon-wrap border-box flex-center">
+                                    <i class="drawer-menu-text-color menu-icon fa-solid fa-user-graduate"></i>
+                                </span>
+                            
+                            关于
+                        </a>
+                        
+                    </label>
+                    
+                </li>
+            
+        </ul>
+    </div>
+
+    <div class="window-mask"></div>
+
+</header>
+
+
+        </div>
+
+        <div class="page-main-content-middle border-box">
+
+            <div class="main-content border-box">
+                
+
+                    
+<div class="fade-in-down-animation">
+    <div class="post-page-container border-box">
+        <div class="post-content-container border-box">
+            
+                <div class="post-content-top border-box"
+                     style="height: 400px"
+                >
+                    <div class="cover-post-title">
+                        8800报警代码大全
+                    </div>
+                    <img class="post-cover" src="/images/photos/img-4.png"
+                         onerror="this.style.display='none'"
+                    >
+                </div>
+            
+
+            <div class="post-content-bottom border-box has-cover">
+                
+
+                
+                    <div class="post-header border-box">
+                        
+                            <div class="avatar-box border-box">
+                                <img src="/images/photos/img-3.png">
+                            </div>
+                        
+                        <div class="info-box">
+                            <div class="author border-box">
+                                <span class="name">zoyo</span>
+                                
+                                    <span class="author-badge">化神</span>
+                                
+                            </div>
+                            <div class="meta-info border-box">
+                                
+
+<div class="post-meta-info-container border-box post">
+    <div class="post-meta-info border-box">
+        
+
+        
+            <span class="meta-info-item post-create-date">
+                <i class="icon fa-solid fa-calendar-plus"></i>&nbsp;
+                <span class="datetime">2026-11-17 09:27:00</span>
+            </span>
+
+            
+                <span class="meta-info-item post-update-date">
+                    <i class="icon fa-solid fa-file-pen"></i>&nbsp;
+                    <span class="datetime" data-updated="Sat Dec 05 2026 23:04:16 GMT+0800">2026-12-05 23:04:16</span>
+                </span>
+            
+        
+
+        
+            <span class="meta-info-item post-category border-box"><i class="icon fas fa-folder"></i>&nbsp;
+                <ul class="post-category-ul">
+                    
+                            <li class="category-item"><a href="/categories/%E8%AE%BE%E5%A4%87%E4%B8%8E%E7%A1%AC%E4%BB%B6/">设备与硬件</a></li>
+                        
+                    
+                </ul>
+            </span>
+        
+
+        
+            <span class="post-tag meta-info-item border-box">
+                <ul class="post-tag-ul">
+                    
+                            <li class="tag-item"><span class="tag-separator"><i class="icon fas fa-hashtag"></i></span><a href="/tags/datacon8800/">datacon8800</a></li>
+                        
+                    
+                            <li class="tag-item"><span class="tag-separator"><i class="icon fas fa-hashtag"></i></span><a href="/tags/%E6%8A%A5%E8%AD%A6%E4%BB%A3%E7%A0%81/">报警代码</a></li>
+                        
+                    
+                            <li class="tag-item"><span class="tag-separator"><i class="icon fas fa-hashtag"></i></span><a href="/tags/%E4%B8%AD%E8%8B%B1%E5%AF%B9%E7%85%A7/">中英对照</a></li>
+                        
+                    
+                            <li class="tag-item"><span class="tag-separator"><i class="icon fas fa-hashtag"></i></span><a href="/tags/%E9%80%9F%E6%9F%A5/">速查</a></li>
+                        
+                    
+                </ul>
+            </span>
+        
+
+        
+        
+            <span class="meta-info-item post-wordcount">
+                <i class="icon fas fa-file-word"></i>&nbsp;<span>15.7k 字</span>
+            </span>
+        
+        
+        
+            <span class="meta-info-item post-pv">
+                <i class="icon fas fa-eye"></i>&nbsp;<span id="busuanzi_value_page_pv"></span>
+            </span>
+        
+    </div>
+
+    
+</div>
+
+                            </div>
+                        </div>
+                    </div>
+                
+
+                <div class="post-content keep-markdown-body code-block-unshrink">
+                    
+
+                    
+                         <h1 id="8800报警代码大全"><a class="markdownIt-Anchor" href="#8800报警代码大全"></a> 8800报警代码大全</h1>
+<blockquote>
+<p>摘要：Datacon 8800 全量报警中英对照速查表：ALID / ErrorCode / Category / 报警文本 / 描述。</p>
+</blockquote>
+<hr>
+<blockquote>
+<p>Datacon 8800 全量报警代码中英对照表（ALID / ErrorCode / Category / 报警文本 / 描述 / CEID）。</p>
+</blockquote>
+<p>**<code>8800报警代码.xlsx（未随本次导入）**</code></p>
+<table>
+<thead>
+<tr>
+<th>ALID</th>
+<th>ErrorCode</th>
+<th>Category</th>
+<th>Alarm Text (ALTX)</th>
+<th>报警文本 (ALTX)</th>
+<th>Description</th>
+<th>描述</th>
+<th>CEID ON</th>
+<th>CEID OFF</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>131195</td>
+<td>2.123</td>
+<td>64</td>
+<td>Error occured</td>
+<td>发生错误</td>
+<td>%1. Operation will be aborted.</td>
+<td>%1。操作将被中止。</td>
+<td>33585920</td>
+<td>33585921</td>
+</tr>
+<tr>
+<td>131893</td>
+<td>2.821</td>
+<td>65</td>
+<td>Largest available memory stack<br>smaller than 1 MB</td>
+<td>最大可用内存堆栈<br>小于 1 MB</td>
+<td>Backup data, run machine empty and reboot.</td>
+<td>备份数据，空运行机器并重新启动。</td>
+<td>33764608</td>
+<td>33764609</td>
+</tr>
+<tr>
+<td>131894</td>
+<td>2.822</td>
+<td>65</td>
+<td>Largest available memory stack<br>smaller than 500 KB</td>
+<td>最大可用内存堆栈<br>小于 500 KB</td>
+<td>Machine will be rebooted.</td>
+<td>机器将重新启动。</td>
+<td>33764864</td>
+<td>33764865</td>
+</tr>
+<tr>
+<td>131895</td>
+<td>2.823</td>
+<td>68</td>
+<td>Largest available memory stack<br>smaller than 500 KB</td>
+<td>最大可用内存堆栈<br>小于 500 KB</td>
+<td>Machine will be rebooted. Save all data first?</td>
+<td>机器将重新启动。是否先保存所有数据？</td>
+<td>33765120</td>
+<td>33765121</td>
+</tr>
+<tr>
+<td>131902</td>
+<td>2.83</td>
+<td>64</td>
+<td>Printer queue is full</td>
+<td>打印机队列已满</td>
+<td>Printer access is blocked due to ongoing printing. Repeat<br>print command.</td>
+<td>由于正在进行打印，打印机访问被阻止。重复打印命令。</td>
+<td>33766912</td>
+<td>33766913</td>
+</tr>
+<tr>
+<td>131903</td>
+<td>2.831</td>
+<td>64</td>
+<td>Printer has run out of paper</td>
+<td>打印机缺纸</td>
+<td>Insert paper and repeat print command.</td>
+<td>插入纸张并重复打印命令。</td>
+<td>33767168</td>
+<td>33767169</td>
+</tr>
+<tr>
+<td>131904</td>
+<td>2.832</td>
+<td>64</td>
+<td>Printer offline</td>
+<td>打印机脱机</td>
+<td>Put printer online and repeat print command.</td>
+<td>将打印机联机并重复打印命令。</td>
+<td>33767424</td>
+<td>33767425</td>
+</tr>
+<tr>
+<td>131913</td>
+<td>2.841</td>
+<td>66</td>
+<td>There is no component on the<br>bonding head.</td>
+<td>焊接头上没有元件。</td>
+<td>Confirm with OK to repeat pickup attempt.</td>
+<td>单击“OK”确认以重复拾取尝试。</td>
+<td>33769728</td>
+<td>33769729</td>
+</tr>
+<tr>
+<td>131914</td>
+<td>2.842</td>
+<td>66</td>
+<td>Tool rotation time exceeded.</td>
+<td>刀具旋转时间已超出。</td>
+<td>Confirm with OK to wait again.</td>
+<td>单击“OK”确认并再次等待。</td>
+<td>33769984</td>
+<td>33769985</td>
+</tr>
+<tr>
+<td>131920</td>
+<td>2.848</td>
+<td>66</td>
+<td>The BMC kit vacuum cannot be<br>switched off</td>
+<td>BMC 套件真空吸尘器无法关闭</td>
+<td>Check valve function.</td>
+<td>检查阀门功能。</td>
+<td>33771520</td>
+<td>33771521</td>
+</tr>
+<tr>
+<td>131924</td>
+<td>2.852</td>
+<td>64</td>
+<td>Pressure reduction in the main<br>supply.</td>
+<td>主供给压力降低。</td>
+<td>The air pressure is %1 bar and has thus fallen under the limit<br>set of %2 bar.</td>
+<td>气压为 %1 bar，因此已降至设定的 %2 bar 的极限值以下。</td>
+<td>33772544</td>
+<td>33772545</td>
+</tr>
+<tr>
+<td>131925</td>
+<td>2.853</td>
+<td>64</td>
+<td>Vacuum reduction in the main<br>supply.</td>
+<td>主供给中的真空减少。</td>
+<td>The vacuum level is %1 bar and is thus under the limit set of<br>%2 bar.</td>
+<td>真空度为 %1 bar，因此低于设定的 %2 bar 极限值。</td>
+<td>33772800</td>
+<td>33772801</td>
+</tr>
+<tr>
+<td>131926</td>
+<td>2.854</td>
+<td>64</td>
+<td>Cooling air failure</td>
+<td>冷却空气故障</td>
+<td>The cooling air for the left servo system has failed. Inform a<br>service technician.</td>
+<td>左伺服系统冷却空气出现故障。通知<br>维修技术人员。</td>
+<td>33773056</td>
+<td>33773057</td>
+</tr>
+<tr>
+<td>131927</td>
+<td>2.855</td>
+<td>64</td>
+<td>Cooling air failure</td>
+<td>冷却空气故障</td>
+<td>The cooling air for the right servo system has failed. Inform<br>a service technician.</td>
+<td>右伺服系统冷却空气出现故障。通知<br>维修技术人员。</td>
+<td>33773312</td>
+<td>33773313</td>
+</tr>
+<tr>
+<td>131928</td>
+<td>2.856</td>
+<td>66</td>
+<td>The vacuum for the left bonding<br>head cannot be switched off</td>
+<td>左侧粘合头的真空<br>无法关闭</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33773568</td>
+<td>33773569</td>
+</tr>
+<tr>
+<td>131929</td>
+<td>2.857</td>
+<td>66</td>
+<td>The vacuum for the right bond<br>ing head cannot be switched<br>off</td>
+<td>右侧粘合头的真空无法关闭</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33773824</td>
+<td>33773825</td>
+</tr>
+<tr>
+<td>131930</td>
+<td>2.858</td>
+<td>66</td>
+<td>The nitrogen for the left bond<br>ing head cannot be switched<br>off</td>
+<td>左侧焊头的氮气无法关闭</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33774080</td>
+<td>33774081</td>
+</tr>
+<tr>
+<td>131931</td>
+<td>2.859</td>
+<td>66</td>
+<td>The nitrogen for the right bond<br>ing head cannot be switched<br>off</td>
+<td>右侧焊接头的氮气无法关闭</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33774336</td>
+<td>33774337</td>
+</tr>
+<tr>
+<td>131932</td>
+<td>2.86</td>
+<td>66</td>
+<td>The vacuum for the BMC kit<br>cannot be switched on</td>
+<td>BMC 套件的真空吸尘器<br>无法打开</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33774592</td>
+<td>33774593</td>
+</tr>
+<tr>
+<td>131933</td>
+<td>2.861</td>
+<td>66</td>
+<td>The nitrogen for the right bond<br>ing head cannot be switched<br>on</td>
+<td>右侧焊接头的氮气无法打开</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33774848</td>
+<td>33774849</td>
+</tr>
+<tr>
+<td>131934</td>
+<td>2.862</td>
+<td>66</td>
+<td>The vacuum for the right bond<br>ing head cannot be switched<br>on</td>
+<td>右侧粘合头的真空装置无法打开</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33775104</td>
+<td>33775105</td>
+</tr>
+<tr>
+<td>131935</td>
+<td>2.863</td>
+<td>66</td>
+<td>The vacuum for the left bonding<br>head cannot be switched on</td>
+<td>左侧焊接头的真空装置无法打开</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33775360</td>
+<td>33775361</td>
+</tr>
+<tr>
+<td>131936</td>
+<td>2.864</td>
+<td>66</td>
+<td>The nitrogen for the left bond<br>ing head cannot be switched<br>on</td>
+<td>左侧焊头氮气无法开启</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33775616</td>
+<td>33775617</td>
+</tr>
+<tr>
+<td>131937</td>
+<td>2.865</td>
+<td>66</td>
+<td>The nitrogen for the left flip<br>unit cannot be switched on</td>
+<td>左翻盖装置的氮气<br>无法打开</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33775872</td>
+<td>33775873</td>
+</tr>
+<tr>
+<td>131938</td>
+<td>2.866</td>
+<td>66</td>
+<td>The nitrogen for the left flip<br>unit cannot be switched off</td>
+<td>左翻盖装置的氮气<br>无法关闭</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33776128</td>
+<td>33776129</td>
+</tr>
+<tr>
+<td>131939</td>
+<td>2.867</td>
+<td>66</td>
+<td>The vacuum for the left flip unit<br>cannot be switched on</td>
+<td>左翻转装置的真空装置<br>无法开启</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33776384</td>
+<td>33776385</td>
+</tr>
+<tr>
+<td>131940</td>
+<td>2.868</td>
+<td>66</td>
+<td>The vacuum for the left flip unit<br>cannot be switched off</td>
+<td>左翻转装置的真空装置<br>无法关闭</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33776640</td>
+<td>33776641</td>
+</tr>
+<tr>
+<td>131941</td>
+<td>2.869</td>
+<td>66</td>
+<td>The nitrogen for the right flip<br>unit cannot be switched on</td>
+<td>右侧翻转装置的氮气无法打开</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33776896</td>
+<td>33776897</td>
+</tr>
+<tr>
+<td>131942</td>
+<td>2.87</td>
+<td>66</td>
+<td>The nitrogen for the right flip<br>unit cannot be switched off</td>
+<td>右侧翻转装置的氮气<br>无法关闭</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33777152</td>
+<td>33777153</td>
+</tr>
+<tr>
+<td>131943</td>
+<td>2.871</td>
+<td>66</td>
+<td>The vacuum for the right flip<br>unit cannot be switched on</td>
+<td>右侧翻转装置的真空吸尘器<br>无法开启</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33777408</td>
+<td>33777409</td>
+</tr>
+<tr>
+<td>131944</td>
+<td>2.872</td>
+<td>66</td>
+<td>The vacuum for the right flip<br>unit cannot be switched off</td>
+<td>右侧翻转装置的真空吸尘器<br>无法关闭</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33777664</td>
+<td>33777665</td>
+</tr>
+<tr>
+<td>131945</td>
+<td>2.873</td>
+<td>66</td>
+<td>The nitrogen for the ejection<br>system cannot be switched on</td>
+<td>弹射系统的氮气无法打开</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33777920</td>
+<td>33777921</td>
+</tr>
+<tr>
+<td>131946</td>
+<td>2.874</td>
+<td>66</td>
+<td>The nitrogen for the ejection<br>system cannot be switched off</td>
+<td>弹射系统的氮气不能关闭</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33778176</td>
+<td>33778177</td>
+</tr>
+<tr>
+<td>131947</td>
+<td>2.875</td>
+<td>66</td>
+<td>The vacuum for the ejection<br>system cannot be switched on</td>
+<td>弹射系统的真空无法开启</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33778432</td>
+<td>33778433</td>
+</tr>
+<tr>
+<td>131948</td>
+<td>2.876</td>
+<td>66</td>
+<td>The vacuum for the ejection<br>system cannot be switched off</td>
+<td>弹射系统的真空不能关闭</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33778688</td>
+<td>33778689</td>
+</tr>
+<tr>
+<td>131949</td>
+<td>2.877</td>
+<td>67</td>
+<td>Ejection system tool holder<br>cannot be moved out.</td>
+<td>弹射系统刀架<br>无法移出。</td>
+<td>Ejection system tool holder for slot %1 cannot be moved<br>out. Check whether anything is jammed or if the compressed<br>air supply has been interupted and confirm this message.</td>
+<td>插槽 %1 的弹射系统工具支架无法移出。检查是否有东西卡住或压缩空气供应是否中断，并确认此消息。</td>
+<td>33778944</td>
+<td>33778945</td>
+</tr>
+<tr>
+<td>131952</td>
+<td>2.88</td>
+<td>66</td>
+<td>Initialization of the ES tool<br>bench failed</td>
+<td>ES 工具台初始化失败</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33779712</td>
+<td>33779713</td>
+</tr>
+<tr>
+<td>131953</td>
+<td>2.881</td>
+<td>66</td>
+<td>Initialization of the ejection<br>system lifting movement failed.</td>
+<td>弹射系统升降运动初始化失败。</td>
+<td>Check whether all safety switches are closed or inform a<br>service technician.</td>
+<td>检查所有安全开关是否关闭或通知服务技术人员。</td>
+<td>33779968</td>
+<td>33779969</td>
+</tr>
+<tr>
+<td>131954</td>
+<td>2.882</td>
+<td>66</td>
+<td>Initialization of the wafer<br>camera focus axis failed.</td>
+<td>晶圆相机焦距轴初始化失败。</td>
+<td>Check whether all safety switches are closed or inform a<br>service technician.</td>
+<td>检查所有安全开关是否关闭或通知服务技术人员。</td>
+<td>33780224</td>
+<td>33780225</td>
+</tr>
+<tr>
+<td>131955</td>
+<td>2.883</td>
+<td>66</td>
+<td>Initialization of the wafer<br>camera zoom axis failed.</td>
+<td>晶圆相机变焦轴初始化失败。</td>
+<td>Check whether all safety switches are closed or inform a<br>service technician.</td>
+<td>检查所有安全开关是否关闭或通知服务技术人员。</td>
+<td>33780480</td>
+<td>33780481</td>
+</tr>
+<tr>
+<td>131956</td>
+<td>2.884</td>
+<td>67</td>
+<td>ES tool cannot move to position</td>
+<td>ES工具无法移动到位置</td>
+<td>-Check assembly group for jamming -Check motor function<br>-Check motor data -Call maintenance technician</td>
+<td>-检查组装件是否堵塞 -检查电机功能<br>-检查电机数据 -致电维修技术人员</td>
+<td>33780736</td>
+<td>33780737</td>
+</tr>
+<tr>
+<td>131957</td>
+<td>2.885</td>
+<td>67</td>
+<td>The lifting movement of the<br>ejection system is not initialized.</td>
+<td>弹射系统的升降运动<br>尚未初始化。</td>
+<td>Confirm this message and re-initialize the machine.</td>
+<td>确认此消息并重新初始化机器。</td>
+<td>33780992</td>
+<td>33780993</td>
+</tr>
+<tr>
+<td>131958</td>
+<td>2.886</td>
+<td>67</td>
+<td>The lifting movement of the<br>ejection system is not initialized.</td>
+<td>弹射系统的升降运动<br>尚未初始化。</td>
+<td>Confirm this message and re-initialize the machine.</td>
+<td>确认此消息并重新初始化机器。</td>
+<td>33781248</td>
+<td>33781249</td>
+</tr>
+<tr>
+<td>131959</td>
+<td>2.887</td>
+<td>67</td>
+<td>The wafer camera focus is not<br>initialized.</td>
+<td>晶圆相机焦距未初始化。</td>
+<td>Confirm this message and re-initialize the machine.</td>
+<td>确认此消息并重新初始化机器。</td>
+<td>33781504</td>
+<td>33781505</td>
+</tr>
+<tr>
+<td>131960</td>
+<td>2.888</td>
+<td>66</td>
+<td>The wafer camera focus is not<br>initialized.</td>
+<td>晶圆相机焦距未初始化。</td>
+<td>Confirm this message and re-initialize the machine.</td>
+<td>确认此消息并重新初始化机器。</td>
+<td>33781760</td>
+<td>33781761</td>
+</tr>
+<tr>
+<td>131961</td>
+<td>2.889</td>
+<td>66</td>
+<td>The magazine clamping cannot<br>be opened.</td>
+<td>弹匣夹无法打开。</td>
+<td>Check if anything is jammed or if the compressed air supply<br>has been interrupted.</td>
+<td>检查是否有任何东西被卡住或压缩空气供应是否中断。</td>
+<td>33782016</td>
+<td>33782017</td>
+</tr>
+<tr>
+<td>131962</td>
+<td>2.89</td>
+<td>66</td>
+<td>Change wafer magazine</td>
+<td>更换晶圆匣</td>
+<td>Remove the magazine with the processed wafer from the<br>magazine holder.</td>
+<td>从弹匣支架中取出装有已处理晶圆的弹匣。</td>
+<td>33782272</td>
+<td>33782273</td>
+</tr>
+<tr>
+<td>131964</td>
+<td>2.892</td>
+<td>66</td>
+<td>The magazine clamping cannot<br>be closed.</td>
+<td>弹匣夹无法<br>关闭。</td>
+<td>Check whether anything is jammed or if the compressed air<br>supply has been interrupted.</td>
+<td>检查是否有任何东西被堵塞或压缩空气供应是否中断。</td>
+<td>33782784</td>
+<td>33782785</td>
+</tr>
+<tr>
+<td>131966</td>
+<td>2.894</td>
+<td>66</td>
+<td>Wafer magazine change</td>
+<td>晶圆库更换</td>
+<td>Place a full wafer magazine onto the wafer magazine holder.</td>
+<td>将满的晶圆匣放置到晶圆匣支架上。</td>
+<td>33783296</td>
+<td>33783297</td>
+</tr>
+<tr>
+<td>131967</td>
+<td>2.895</td>
+<td>66</td>
+<td>The wafer clamping cannot be<br>closed.</td>
+<td>晶圆夹钳无法闭合。</td>
+<td>Check whether anything is jammed or if the compressed air<br>supply has been interrupted.</td>
+<td>检查是否有任何东西被堵塞或压缩空气供应是否中断。</td>
+<td>33783552</td>
+<td>33783553</td>
+</tr>
+<tr>
+<td>131968</td>
+<td>2.896</td>
+<td>66</td>
+<td>The Z axis of the wafer transfer<br>system could not be raised.</td>
+<td>晶圆传送系统的 Z 轴无法升高。</td>
+<td>Check whether anything is jammed or if the compressed air<br>supply has been interrupted.</td>
+<td>检查是否有任何东西被堵塞或压缩空气供应是否中断。</td>
+<td>33783808</td>
+<td>33783809</td>
+</tr>
+<tr>
+<td>131969</td>
+<td>2.897</td>
+<td>66</td>
+<td>The Z axis of the wafer transfer<br>system cannot be lowered.</td>
+<td>晶圆传送系统的 Z 轴无法降低。</td>
+<td>Check whether anything is jammed or if the compressed air<br>supply has been interrupted.</td>
+<td>检查是否有任何东西被堵塞或压缩空气供应是否中断。</td>
+<td>33784064</td>
+<td>33784065</td>
+</tr>
+<tr>
+<td>131970</td>
+<td>2.898</td>
+<td>67</td>
+<td>Wafer changer motor timeout</td>
+<td>晶圆更换器电机超时</td>
+<td>-Check assembly group for jamming -Check motor function<br>-Check motor data -Call maintenance technician</td>
+<td>-检查组装件是否堵塞 -检查电机功能<br>-检查电机数据 -致电维修技术人员</td>
+<td>33784320</td>
+<td>33784321</td>
+</tr>
+<tr>
+<td>131971</td>
+<td>2.899</td>
+<td>66</td>
+<td>The left slide fluxer cannot be<br>moved</td>
+<td>左侧滑动助焊剂无法移动</td>
+<td>-check motor function -check sensor function.</td>
+<td>- 检查电机功能 - 检查传感器功能。</td>
+<td>33784576</td>
+<td>33784577</td>
+</tr>
+<tr>
+<td>131972</td>
+<td>2.9</td>
+<td>66</td>
+<td>The right slide fluxer cannot be<br>moved</td>
+<td>右侧滑动焊剂器无法移动</td>
+<td>-check motor function -check sensor function.</td>
+<td>- 检查电机功能 - 检查传感器功能。</td>
+<td>33784832</td>
+<td>33784833</td>
+</tr>
+<tr>
+<td>131975</td>
+<td>2.903</td>
+<td>64</td>
+<td>Manual wafer change</td>
+<td>手动晶圆更换</td>
+<td>Place wafer onto wafer table.</td>
+<td>将晶圆放置于晶圆台上。</td>
+<td>33785600</td>
+<td>33785601</td>
+</tr>
+<tr>
+<td>131976</td>
+<td>2.904</td>
+<td>64</td>
+<td>Manual wafer change</td>
+<td>手动晶圆更换</td>
+<td>Remove wafer from wafer table.</td>
+<td>从晶圆台上取出晶圆。</td>
+<td>33785856</td>
+<td>33785857</td>
+</tr>
+<tr>
+<td>131977</td>
+<td>2.905</td>
+<td>66</td>
+<td>Calibration search failed</td>
+<td>校准搜索失败</td>
+<td>Clean the calibration mark.</td>
+<td>清洁校准标记。</td>
+<td>33786112</td>
+<td>33786113</td>
+</tr>
+<tr>
+<td>131978</td>
+<td>2.906</td>
+<td>64</td>
+<td>Calibration search failed</td>
+<td>校准搜索失败</td>
+<td>The calibration search has failed again. Optimize search.</td>
+<td>校准搜索再次失败。优化搜索。</td>
+<td>33786368</td>
+<td>33786369</td>
+</tr>
+<tr>
+<td>131979</td>
+<td>2.907</td>
+<td>64</td>
+<td>Attach touchdown tool to left<br>bonding head</td>
+<td>将触地工具安装到左焊接头上</td>
+<td></td>
+<td></td>
+<td>33786624</td>
+<td>33786625</td>
+</tr>
+<tr>
+<td>131980</td>
+<td>2.908</td>
+<td>64</td>
+<td>Wafer-magazine slot preparation</td>
+<td>晶圆匣槽准备</td>
+<td>Keep the wafer-magazine slot empty.</td>
+<td>保持晶圆匣槽为空。</td>
+<td>33786880</td>
+<td>33786881</td>
+</tr>
+<tr>
+<td>131981</td>
+<td>2.909</td>
+<td>66</td>
+<td>The wafer clamping cannot be<br>opened.</td>
+<td>晶圆夹钳无法打开。</td>
+<td>Check whether anything is jammed or if the compressed air<br>supply has been interrupted.</td>
+<td>检查是否有任何东西被堵塞或压缩空气供应是否中断。</td>
+<td>33787136</td>
+<td>33787137</td>
+</tr>
+<tr>
+<td>131982</td>
+<td>2.91</td>
+<td>66</td>
+<td>The wafer transfer system grip<br>pers cannot be closed.</td>
+<td>晶圆传送系统夹具<br>无法关闭。</td>
+<td>Check whether anything is jammed or if the compressed air<br>supply has been interrupted.</td>
+<td>检查是否有任何东西被堵塞或压缩空气供应是否中断。</td>
+<td>33787392</td>
+<td>33787393</td>
+</tr>
+<tr>
+<td>131983</td>
+<td>2.911</td>
+<td>66</td>
+<td>The wafer transfer system grip<br>pers cannot be opened</td>
+<td>晶圆传送系统夹持器<br>无法打开</td>
+<td>Check whether anything is jammed or if the compressed air<br>supply has been interrupted.</td>
+<td>检查是否有任何东西被堵塞或压缩空气供应是否中断。</td>
+<td>33787648</td>
+<td>33787649</td>
+</tr>
+<tr>
+<td>131985</td>
+<td>2.913</td>
+<td>66</td>
+<td>Initialization of wafer transfer<br>system failed</td>
+<td>晶圆传送系统初始化失败</td>
+<td>Check if the assembly group is functioning or inform a ser<br>vice technician.</td>
+<td>检查组装件是否正常运行或通知服务技术人员。</td>
+<td>33788160</td>
+<td>33788161</td>
+</tr>
+<tr>
+<td>131986</td>
+<td>2.914</td>
+<td>64</td>
+<td>No transport unit at input trans<br>port system</td>
+<td>输入运输系统无运输单元</td>
+<td>Fill the input system with transport units.</td>
+<td>用运输单元填充输入系统。</td>
+<td>33788416</td>
+<td>33788417</td>
+</tr>
+<tr>
+<td>131988</td>
+<td>2.916</td>
+<td>64</td>
+<td>The transport system output<br>buffer is full</td>
+<td>传输系统输出缓冲区已满</td>
+<td>Remove transport units.</td>
+<td>移除运输单元。</td>
+<td>33788928</td>
+<td>33788929</td>
+</tr>
+<tr>
+<td>131989</td>
+<td>2.917</td>
+<td>64</td>
+<td>Autocalibration check</td>
+<td>自动校准检查</td>
+<td>The last autocalibration was carried out %1 days ago. For<br>problem-free machine function, you should carry out an<br>autocalibration soon.</td>
+<td>上一次自动校准是在 %1 天前进行的。为了确保机器功能无故障，您应该尽快进行自动校准。</td>
+<td>33789184</td>
+<td>33789185</td>
+</tr>
+<tr>
+<td>131990</td>
+<td>2.918</td>
+<td>66</td>
+<td>The clamping of the ejection<br>tool cannot be opened.</td>
+<td>顶出工具的夹紧装置无法打开。</td>
+<td>Check whether anything is jammed or if the compressed air<br>supply has been interrupted.</td>
+<td>检查是否有任何东西被堵塞或压缩空气供应是否中断。</td>
+<td>33789440</td>
+<td>33789441</td>
+</tr>
+<tr>
+<td>131991</td>
+<td>2.919</td>
+<td>66</td>
+<td>The clamping of the ejection<br>tool cannot be closed.</td>
+<td>顶出工具的夹紧装置<br>无法关闭。</td>
+<td>Check whether anything is jammed or if the compressed air<br>supply has been interrupted.</td>
+<td>检查是否有任何东西被堵塞或压缩空气供应是否中断。</td>
+<td>33789696</td>
+<td>33789697</td>
+</tr>
+<tr>
+<td>131993</td>
+<td>2.921</td>
+<td>64</td>
+<td>The transport system input<br>buffer is empty</td>
+<td>传输系统输入缓冲区为空</td>
+<td>Insert new transportunit.</td>
+<td>插入新的运输单元。</td>
+<td>33790208</td>
+<td>33790209</td>
+</tr>
+<tr>
+<td>131995</td>
+<td>2.923</td>
+<td>66</td>
+<td>Output line in transport system<br>could not be initialized</td>
+<td>传输系统中的输出线<br>无法初始化</td>
+<td>Is a transport unit jammed between the output line and the<br>output system? Is the transport system width set correctly?</td>
+<td>输送单元是否堵塞在输出线和输出系统之间？输送系统宽度是否设置正确？</td>
+<td>33790720</td>
+<td>33790721</td>
+</tr>
+<tr>
+<td>131996</td>
+<td>2.924</td>
+<td>66</td>
+<td>Output line in transport system<br>could not be initialized</td>
+<td>传输系统中的输出线<br>无法初始化</td>
+<td>Is a transport unit jammed between the bonding area and<br>the output line? Is the transport system width set correctly?</td>
+<td>输送单元是否堵塞在粘合区域和输出线之间？输送系统宽度是否设置正确？</td>
+<td>33790976</td>
+<td>33790977</td>
+</tr>
+<tr>
+<td>131997</td>
+<td>2.925</td>
+<td>66</td>
+<td>The vacuum could not be<br>switched off</td>
+<td>吸尘器无法关闭</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33791232</td>
+<td>33791233</td>
+</tr>
+<tr>
+<td>131998</td>
+<td>2.926</td>
+<td>66</td>
+<td>The transport system could not<br>be raised/lowered in the bonding<br>area</td>
+<td>运输系统无法在粘合区域上升/下降</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33791488</td>
+<td>33791489</td>
+</tr>
+<tr>
+<td>131999</td>
+<td>2.927</td>
+<td>66</td>
+<td>The bonding area in the trans<br>port system could not be initial<br>ized</td>
+<td>传输系统中的粘合区域无法初始化</td>
+<td>Is a transport unit jammed between the input line and the<br>bonding area? Is the transport system width set correctly?</td>
+<td>输送单元是否堵塞在输入线和粘合区域之间？输送系统宽度是否设置正确？</td>
+<td>33791744</td>
+<td>33791745</td>
+</tr>
+<tr>
+<td>132001</td>
+<td>2.929</td>
+<td>66</td>
+<td>Offset adjustment of the gantry<br>system.</td>
+<td>龙门系统的偏移调整。</td>
+<td>CAUTION: the adjustment of the gantry system starts au<br>tomatically as soon as you confirm with OK. Check whether<br>the BMC component is present and close the cover.</td>
+<td>注意：单击 OK 确认后，龙门系统调整将自动开始。检查 BMC 组件是否存在，然后关闭盖子。</td>
+<td>33792256</td>
+<td>33792257</td>
+</tr>
+<tr>
+<td>132002</td>
+<td>2.93</td>
+<td>66</td>
+<td>Search failed.</td>
+<td>搜索失败。</td>
+<td>Clean the glass component and the glass substrate. Place<br>the glass component with the pattern downwards in the<br>pocket provided in the BMC kit and confirm with OK.</td>
+<td>清洁玻璃组件和玻璃基板。将玻璃组件图案朝下放入BMC套件提供的口袋中，然后单击OK确认。</td>
+<td>33792512</td>
+<td>33792513</td>
+</tr>
+<tr>
+<td>132003</td>
+<td>2.931</td>
+<td>64</td>
+<td>Wafer not clamped correctly</td>
+<td>晶圆夹持不正确</td>
+<td>Confirm the message to correct the error.</td>
+<td>确认消息以更正错误。</td>
+<td>33792768</td>
+<td>33792769</td>
+</tr>
+<tr>
+<td>132004</td>
+<td>2.932</td>
+<td>66</td>
+<td>The initialization sensor for the<br>wafer changing system is not<br>active</td>
+<td>晶圆更换系统的初始化传感器未激活</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33793024</td>
+<td>33793025</td>
+</tr>
+<tr>
+<td>132005</td>
+<td>2.933</td>
+<td>66</td>
+<td>The transport unit was not cor<br>rectly sucked onto the bonding<br>insert.</td>
+<td>运输单元没有正确吸附在粘合插件上。</td>
+<td>The vacuum threshhold value is too high, or the transport<br>unit was not positioned correctly.</td>
+<td>真空阈值过高，或运输单元定位不正确。</td>
+<td>33793280</td>
+<td>33793281</td>
+</tr>
+<tr>
+<td>132006</td>
+<td>2.934</td>
+<td>66</td>
+<td>The vacuum could not be<br>switched on</td>
+<td>吸尘器无法开启</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33793536</td>
+<td>33793537</td>
+</tr>
+<tr>
+<td>132008</td>
+<td>2.936</td>
+<td>66</td>
+<td>The input line for the transport<br>system could not be initialized</td>
+<td>传输系统的输入线<br>无法初始化</td>
+<td>Is a transport unit jammed at the beginning of the input<br>line? Is the transport system width set correctly?</td>
+<td>输送单元是否堵塞在输入线的开头？输送系统宽度是否设置正确？</td>
+<td>33794048</td>
+<td>33794049</td>
+</tr>
+<tr>
+<td>132009</td>
+<td>2.937</td>
+<td>66</td>
+<td>Bonding area in transport sys<br>tem could not be initialized</td>
+<td>运输系统中的粘合区域<br>无法初始化</td>
+<td>Is a transport unit jammed? Is the transport system width<br>set correctly?</td>
+<td>输送单元是否堵塞？输送系统宽度是否设置正确？</td>
+<td>33794304</td>
+<td>33794305</td>
+</tr>
+<tr>
+<td>132011</td>
+<td>2.939</td>
+<td>66</td>
+<td>The input line could not be<br>initialized</td>
+<td>无法初始化输入行</td>
+<td>Is a transport unit jammed at the end of the input line? Is<br>the transport system width set correctly?</td>
+<td>输送单元是否堵塞在输入线末端？输送系统宽度是否设置正确？</td>
+<td>33794816</td>
+<td>33794817</td>
+</tr>
+<tr>
+<td>132013</td>
+<td>2.941</td>
+<td>66</td>
+<td>There is a transport error on the<br>input line</td>
+<td>输入行上存在传输错误</td>
+<td>Is a transport unit jammed on the input line? Is the trans<br>port system width set correctly?</td>
+<td>输送单元是否堵塞在输入线上？输送系统宽度是否设置正确？</td>
+<td>33795328</td>
+<td>33795329</td>
+</tr>
+<tr>
+<td>132016</td>
+<td>2.944</td>
+<td>66</td>
+<td>There is a transport error in the<br>bonding area</td>
+<td>粘合区域发生传输错误</td>
+<td>Is a transport unit jammed in the bonding area? Is the trans<br>port system width set correctly?</td>
+<td>输送单元是否堵塞在粘合区域？输送系统宽度设置是否正确？</td>
+<td>33796096</td>
+<td>33796097</td>
+</tr>
+<tr>
+<td>132017</td>
+<td>2.945</td>
+<td>66</td>
+<td>There is a transport error be<br>tween the input line and the<br>bonding area</td>
+<td>输入线与粘合区域之间存在传输错误</td>
+<td>Is a transport unit jammed in the bonding area? Is the trans<br>port system width set correctly?</td>
+<td>输送单元是否堵塞在粘合区域？输送系统宽度设置是否正确？</td>
+<td>33796352</td>
+<td>33796353</td>
+</tr>
+<tr>
+<td>132018</td>
+<td>2.946</td>
+<td>66</td>
+<td>Tool change</td>
+<td>工具更换</td>
+<td>Attach tool [%1] to the left bonding head.</td>
+<td>将工具[%1]安装至左侧焊接头。</td>
+<td>33796608</td>
+<td>33796609</td>
+</tr>
+<tr>
+<td>132019</td>
+<td>2.947</td>
+<td>66</td>
+<td>The search failed.</td>
+<td>搜索失败。</td>
+<td>Clean the tool and attach it to the bonding head properly<br>centered.</td>
+<td>清洁工具并将其正确居中地安装到焊接头上。</td>
+<td>33796864</td>
+<td>33796865</td>
+</tr>
+<tr>
+<td>132020</td>
+<td>2.948</td>
+<td>66</td>
+<td>The lifting system of the ejec<br>tion system cannot be moved.</td>
+<td>弹射系统的升降系统不能移动。</td>
+<td>The brake cannot be opened. Inform a service technician.</td>
+<td>制动器无法打开。通知服务技术人员。</td>
+<td>33797120</td>
+<td>33797121</td>
+</tr>
+<tr>
+<td>132021</td>
+<td>2.949</td>
+<td>66</td>
+<td>Error at the transport system<br>input area</td>
+<td>运输系统输入区域出现错误</td>
+<td>The transport unit could not be correctly transferred to<br>the machine. Check whether the transport-system width is<br>correctly set. Free the transport unit and place it in front of<br>or under the input sensor.</td>
+<td>运输单元无法正确传输到机器。检查运输系统宽度是否设置正确。释放运输单元并将其放置在输入传感器的前面或下面。</td>
+<td>33797376</td>
+<td>33797377</td>
+</tr>
+<tr>
+<td>132022</td>
+<td>2.95</td>
+<td>67</td>
+<td>The wafer transfer system is not<br>initialized.</td>
+<td>晶圆传送系统尚未初始化。</td>
+<td>Confirm this message and re-initialize the machine.</td>
+<td>确认此消息并重新初始化机器。</td>
+<td>33797632</td>
+<td>33797633</td>
+</tr>
+<tr>
+<td>132023</td>
+<td>2.951</td>
+<td>66</td>
+<td>Input line not initialized</td>
+<td>输入线未初始化</td>
+<td>The input line sensor is constantly active. Check the sensor<br>and confirm with OK to continue. (CANCEL - stops produc<br>tion)</td>
+<td>输入线传感器始终处于活动状态。检查传感器<br>并确认 OK 以继续。（取消 - 停止生产<br>）</td>
+<td>33797888</td>
+<td>33797889</td>
+</tr>
+<tr>
+<td>132024</td>
+<td>2.952</td>
+<td>66</td>
+<td>A transport unit has jammed on<br>the output line of the transport<br>system.</td>
+<td>运输单元已堵塞在运输系统<br>的输出线上。</td>
+<td>Check the transport-system width and place a transport unit<br>on the output line.</td>
+<td>检查输送系统宽度并将输送单元<br>放置在输出线上。</td>
+<td>33798144</td>
+<td>33798145</td>
+</tr>
+<tr>
+<td>132029</td>
+<td>2.957</td>
+<td>64</td>
+<td>The speed of the wafer camera<br>zoom axis is too high</td>
+<td>晶圆相机变焦轴速度过高</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33799424</td>
+<td>33799425</td>
+</tr>
+<tr>
+<td>132030</td>
+<td>2.958</td>
+<td>64</td>
+<td>Initialization of the wafer<br>camera zoom axis failed.</td>
+<td>晶圆相机变焦轴初始化失败。</td>
+<td>Check whether all safety switches are closed or inform a<br>service technician.</td>
+<td>检查所有安全开关是否关闭或通知服务技术人员。</td>
+<td>33799680</td>
+<td>33799681</td>
+</tr>
+<tr>
+<td>132031</td>
+<td>2.959</td>
+<td>64</td>
+<td>The wafer camera zoom axis<br>cannot be moved</td>
+<td>晶圆相机变焦轴<br>无法移动</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33799936</td>
+<td>33799937</td>
+</tr>
+<tr>
+<td>132032</td>
+<td>2.96</td>
+<td>64</td>
+<td>The autofocus cannot be carried<br>out.</td>
+<td>无法进行自动对焦。</td>
+<td>Check whether a high-contrast pattern is visible in the video<br>window.</td>
+<td>检查视频窗口中是否可见高对比度图案。</td>
+<td>33800192</td>
+<td>33800193</td>
+</tr>
+<tr>
+<td>132033</td>
+<td>2.961</td>
+<td>64</td>
+<td>The search could not be carried<br>out</td>
+<td>无法进行搜索</td>
+<td>Check whether the correct search dataset is referenced.</td>
+<td>检查是否引用了正确的搜索数据集。</td>
+<td>33800448</td>
+<td>33800449</td>
+</tr>
+<tr>
+<td>132034</td>
+<td>2.962</td>
+<td>64</td>
+<td>One of the zoom levels is not in<br>the movement area</td>
+<td>其中一个缩放级别不在移动区域内</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33800704</td>
+<td>33800705</td>
+</tr>
+<tr>
+<td>132035</td>
+<td>2.963</td>
+<td>66</td>
+<td>Wafer camera cannot move to<br>zoom level</td>
+<td>晶圆相机无法移动到<br>变焦级别</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33800960</td>
+<td>33800961</td>
+</tr>
+<tr>
+<td>132036</td>
+<td>2.964</td>
+<td>66</td>
+<td>There is a transport error in the<br>bonding area</td>
+<td>粘合区域发生传输错误</td>
+<td>Has a transport unit jammed? Is the transport system set<br>correctly? Free the unbonded transport unit and place it on<br>the input line.</td>
+<td>运输单元是否堵塞？运输系统设置是否正确？释放未粘合的运输单元并将其放置在输入线上。</td>
+<td>33801216</td>
+<td>33801217</td>
+</tr>
+<tr>
+<td>132039</td>
+<td>2.967</td>
+<td>66</td>
+<td>There is a transport error in the<br>bonding area</td>
+<td>粘合区域发生传输错误</td>
+<td>Remove the transport unit and check the transport system<br>width. Place an unbonded transport unit onto the input line<br>and the bonded transport unit in the bonding area.</td>
+<td>移除运输单元并检查运输系统<br>宽度。将未粘合的运输单元放置在输入线上<br>并将粘合的运输单元放置在粘合区域。</td>
+<td>33801984</td>
+<td>33801985</td>
+</tr>
+<tr>
+<td>132040</td>
+<td>2.968</td>
+<td>66</td>
+<td>There is a transport error in the<br>output line</td>
+<td>输出行中存在传输错误</td>
+<td>Is a transport unit jammed at the beginning of the output<br>line? Is the transport system width set correctly?</td>
+<td>输送单元是否堵塞在输出线的开头？输送系统宽度是否设置正确？</td>
+<td>33802240</td>
+<td>33802241</td>
+</tr>
+<tr>
+<td>132041</td>
+<td>2.969</td>
+<td>64</td>
+<td>Insert the tool for the calibra<br>tion.</td>
+<td>插入校准工具。</td>
+<td></td>
+<td></td>
+<td>33802496</td>
+<td>33802497</td>
+</tr>
+<tr>
+<td>132042</td>
+<td>2.97</td>
+<td>66</td>
+<td>Pulling out wafer failed</td>
+<td>拉出晶圆失败</td>
+<td>Wafer in slot %1 could not be reached or is not present.</td>
+<td>无法到达插槽 %1 中的晶圆或该晶圆不存在。</td>
+<td>33802752</td>
+<td>33802753</td>
+</tr>
+<tr>
+<td>132044</td>
+<td>2.972</td>
+<td>64</td>
+<td>The wafer transfer system could<br>not reach the wafer magazine.</td>
+<td>晶圆传送系统<br>无法到达晶圆匣。</td>
+<td>Confirm the message to be able to correct the error.</td>
+<td>确认消息以便能够纠正错误。</td>
+<td>33803264</td>
+<td>33803265</td>
+</tr>
+<tr>
+<td>132045</td>
+<td>2.973</td>
+<td>66</td>
+<td>Correct error</td>
+<td>纠正错误</td>
+<td>Check for any jamming and slide the wafer manually into the<br>wafer magazine.</td>
+<td>检查是否有任何堵塞情况，然后手动将晶圆滑入晶圆匣。</td>
+<td>33803520</td>
+<td>33803521</td>
+</tr>
+<tr>
+<td>132046</td>
+<td>2.974</td>
+<td>64</td>
+<td>No wafer on the wafer holder</td>
+<td>晶圆支架上无晶圆</td>
+<td>Confirm the message to be able to correct the error.</td>
+<td>确认消息以便能够纠正错误。</td>
+<td>33803776</td>
+<td>33803777</td>
+</tr>
+<tr>
+<td>132051</td>
+<td>2.979</td>
+<td>64</td>
+<td>The wafer could not be correctly<br>placed on the wafer table.</td>
+<td>晶圆无法正确<br>放置在晶圆台上。</td>
+<td>Confirm the message to be able to correct the error.</td>
+<td>确认消息以便能够纠正错误。</td>
+<td>33805056</td>
+<td>33805057</td>
+</tr>
+<tr>
+<td>132055</td>
+<td>2.983</td>
+<td>66</td>
+<td>The wafer transfer system could<br>not reach the wafer magazine.</td>
+<td>晶圆传送系统<br>无法到达晶圆匣。</td>
+<td>OK to try again. (CANCEL - stops production).</td>
+<td>好的，再试一次。（取消 - 停止生产）。</td>
+<td>33806080</td>
+<td>33806081</td>
+</tr>
+<tr>
+<td>132056</td>
+<td>2.984</td>
+<td>66</td>
+<td>No wafer could be clamped</td>
+<td>无法夹紧晶圆</td>
+<td>The wafer has been manually removed or there is a sensor<br>defect. Inform a technician to correct the problem.</td>
+<td>晶圆已被手动移除或传感器有缺陷。通知技术人员纠正问题。</td>
+<td>33806336</td>
+<td>33806337</td>
+</tr>
+<tr>
+<td>132057</td>
+<td>2.985</td>
+<td>66</td>
+<td>The wafer transfer system can<br>not be moved</td>
+<td>晶圆传送系统无法移动</td>
+<td>Remove any jamming or inform a service technician.</td>
+<td>消除所有堵塞或通知服务技术人员。</td>
+<td>33806592</td>
+<td>33806593</td>
+</tr>
+<tr>
+<td>132058</td>
+<td>2.986</td>
+<td>64</td>
+<td>The wafer is in the gripper of<br>the wafer transfer system</td>
+<td>晶圆位于晶圆传送系统的夹持器中</td>
+<td>Check the mechanical and software settings.</td>
+<td>检查机械和软件设置。</td>
+<td>33806848</td>
+<td>33806849</td>
+</tr>
+<tr>
+<td>132059</td>
+<td>2.987</td>
+<td>64</td>
+<td>The wafer is in the wafer gripper</td>
+<td>晶圆位于晶圆夹持器中</td>
+<td>Check the mechanical and software settings.</td>
+<td>检查机械和软件设置。</td>
+<td>33807104</td>
+<td>33807105</td>
+</tr>
+<tr>
+<td>132062</td>
+<td>2.99</td>
+<td>66</td>
+<td>Select magazine slot</td>
+<td>选择弹匣槽</td>
+<td>Select the wafer magazine slot or remove the wafer manually.<br>Slot 1 = bottom magazine slot.</td>
+<td>选择晶圆匣槽或手动取出晶圆。<br>槽 1 = 底部匣槽。</td>
+<td>33807872</td>
+<td>33807873</td>
+</tr>
+<tr>
+<td>132063</td>
+<td>2.991</td>
+<td>64</td>
+<td>Take the wafer off the wafer<br>table.</td>
+<td>将晶圆从晶圆台上取下。</td>
+<td></td>
+<td></td>
+<td>33808128</td>
+<td>33808129</td>
+</tr>
+<tr>
+<td>132064</td>
+<td>2.992</td>
+<td>66</td>
+<td>The bonding area in the trans<br>port system could not be initial<br>ized</td>
+<td>传输系统中的粘合区域无法初始化</td>
+<td>Has a transport unit jammed? Was the transport system<br>width set correctly? Place a transport unit into bonding area.</td>
+<td>传送单元是否堵塞？传送系统宽度设置是否正确？将传送单元放入粘合区域。</td>
+<td>33808384</td>
+<td>33808385</td>
+</tr>
+<tr>
+<td>132065</td>
+<td>2.993</td>
+<td>66</td>
+<td>The output line in the transport<br>system could not be initialized</td>
+<td>传输系统中的输出线路<br>无法初始化</td>
+<td>Check whether a transport unit has jammed.</td>
+<td>检查传送单元是否被卡住。</td>
+<td>33808640</td>
+<td>33808641</td>
+</tr>
+<tr>
+<td>132066</td>
+<td>2.994</td>
+<td>66</td>
+<td>The bonding area in the trans<br>port system could not be initial<br>ized</td>
+<td>传输系统中的粘合区域无法初始化</td>
+<td>Check whether a transport unit has jammed.</td>
+<td>检查传送单元是否被卡住。</td>
+<td>33808896</td>
+<td>33808897</td>
+</tr>
+<tr>
+<td>132067</td>
+<td>2.995</td>
+<td>66</td>
+<td>The input line in the transport<br>system could not be initialized</td>
+<td>传输系统中的输入线<br>无法初始化</td>
+<td>Check whether a transport unit has jammed.</td>
+<td>检查传送单元是否被卡住。</td>
+<td>33809152</td>
+<td>33809153</td>
+</tr>
+<tr>
+<td>132068</td>
+<td>2.996</td>
+<td>66</td>
+<td>Transport unit can not leave the<br>machine</td>
+<td>运输单元不能离开机器</td>
+<td>A transport system jam has occured at the output transfer.<br>Move the transport unit back to the output line.</td>
+<td>输出传输处发生传输系统堵塞。<br>将传输单元移回输出线。</td>
+<td>33809408</td>
+<td>33809409</td>
+</tr>
+<tr>
+<td>132070</td>
+<td>2.998</td>
+<td>64</td>
+<td>SMEMA: error transferring the<br>transport unit</td>
+<td>SMEMA：传输运输单元时出错</td>
+<td>The input machine interrupted the transfer of a transport<br>unit. The transfer process has been stopped.</td>
+<td>输入机中断了传输单元的传输。传输过程已停止。</td>
+<td>33809920</td>
+<td>33809921</td>
+</tr>
+<tr>
+<td>132071</td>
+<td>2.999</td>
+<td>64</td>
+<td>The speed of the Z axis cannot<br>be set</td>
+<td>Z轴速度无法设定</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33810176</td>
+<td>33810177</td>
+</tr>
+<tr>
+<td>132072</td>
+<td>2.1</td>
+<td>64</td>
+<td>Touchdown error</td>
+<td>接地错误</td>
+<td>The Z axis cannot be moved.</td>
+<td>Z轴无法移动。</td>
+<td>33810432</td>
+<td>33810433</td>
+</tr>
+<tr>
+<td>132073</td>
+<td>2.1001</td>
+<td>64</td>
+<td>Touchdown error</td>
+<td>接地错误</td>
+<td>The distance between touchdown tool and surface is too<br>large. Place tool 1 mm over the surface and carry out touch<br>down again.</td>
+<td>触压工具与表面之间的距离太大。将工具放置在距离表面 1 毫米的位置，然后再次触压。</td>
+<td>33810688</td>
+<td>33810689</td>
+</tr>
+<tr>
+<td>132074</td>
+<td>2.1002</td>
+<td>64</td>
+<td>Pressure reduction in the nitro<br>gen main supply</td>
+<td>氮气主供给压力降低</td>
+<td>The nitrogen pressure is %1 bar and has thus fallen under<br>the limit set of %2 bar.</td>
+<td>氮气压力为 %1 bar，因此已降至<br>设定的 %2 bar 限值以下。</td>
+<td>33810944</td>
+<td>33810945</td>
+</tr>
+<tr>
+<td>132075</td>
+<td>2.1003</td>
+<td>66</td>
+<td>Touchdown on calibration mark<br>failed</td>
+<td>校准标记着陆失败</td>
+<td>Check the function of the touchdown sensor.</td>
+<td>检查接地传感器的功能。</td>
+<td>33811200</td>
+<td>33811201</td>
+</tr>
+<tr>
+<td>132076</td>
+<td>2.1004</td>
+<td>64</td>
+<td>Move to the upper right corner.</td>
+<td>移至右上角。</td>
+<td></td>
+<td></td>
+<td>33811456</td>
+<td>33811457</td>
+</tr>
+<tr>
+<td>132077</td>
+<td>2.1005</td>
+<td>64</td>
+<td>Move to the lower right corner.</td>
+<td>移至右下角。</td>
+<td></td>
+<td></td>
+<td>33811712</td>
+<td>33811713</td>
+</tr>
+<tr>
+<td>132078</td>
+<td>2.1006</td>
+<td>66</td>
+<td>The cooling air could not be<br>switched on</td>
+<td>无法开启冷却空气</td>
+<td>The gantry cooling is not working. Inform a service techni<br>cian.</td>
+<td>机架冷却不工作。通知服务技术人员。</td>
+<td>33811968</td>
+<td>33811969</td>
+</tr>
+<tr>
+<td>132079</td>
+<td>2.1007</td>
+<td>66</td>
+<td>Cooling air failure</td>
+<td>冷却空气故障</td>
+<td>No cooling air can be provided to the gantry cooling system.<br>As long as no cooling air is available, only step operation is<br>possible.</td>
+<td>无法向龙门冷却系统提供冷却空气。<br>只要没有冷却空气，就只能进行步进操作。</td>
+<td>33812224</td>
+<td>33812225</td>
+</tr>
+<tr>
+<td>132082</td>
+<td>2.101</td>
+<td>64</td>
+<td>The main air pressure sensor is<br>not working.</td>
+<td>主气压传感器<br>不工作。</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33812992</td>
+<td>33812993</td>
+</tr>
+<tr>
+<td>132083</td>
+<td>2.1011</td>
+<td>64</td>
+<td>The nitrogen and vacuum sen<br>sors are not working.</td>
+<td>氮气和真空传感器不工作。</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33813248</td>
+<td>33813249</td>
+</tr>
+<tr>
+<td>132084</td>
+<td>2.1012</td>
+<td>64</td>
+<td>Attach BMC tool to left bond<br>ing head.</td>
+<td>将 BMC 工具安装到左焊接头上。</td>
+<td></td>
+<td></td>
+<td>33813504</td>
+<td>33813505</td>
+</tr>
+<tr>
+<td>132085</td>
+<td>2.1013</td>
+<td>64</td>
+<td>Attach UC tool to left bonding<br>head.</td>
+<td>将 UC 工具安装到左侧焊接头上。</td>
+<td></td>
+<td></td>
+<td>33813760</td>
+<td>33813761</td>
+</tr>
+<tr>
+<td>132086</td>
+<td>2.1014</td>
+<td>64</td>
+<td>Change the tool on the bonding<br>head.</td>
+<td>更换焊接头上的工具。</td>
+<td></td>
+<td></td>
+<td>33814016</td>
+<td>33814017</td>
+</tr>
+<tr>
+<td>132087</td>
+<td>2.1015</td>
+<td>64</td>
+<td>ES tool change</td>
+<td>ES 工具更改</td>
+<td>Remove the ES tool %1 from the ejection system.</td>
+<td>从弹射系统中移除 ES 工具 %1。</td>
+<td>33814272</td>
+<td>33814273</td>
+</tr>
+<tr>
+<td>132089</td>
+<td>2.1017</td>
+<td>64</td>
+<td>Which ES tool is on the ejection<br>system?</td>
+<td>弹射系统上有哪种 ES 工具？</td>
+<td></td>
+<td></td>
+<td>33814784</td>
+<td>33814785</td>
+</tr>
+<tr>
+<td>132090</td>
+<td>2.1018</td>
+<td>64</td>
+<td>ES tool change</td>
+<td>ES 工具更改</td>
+<td>Place the ES tool %1 into the ejection system.</td>
+<td>将 ES 工具 %1 放入弹射系统。</td>
+<td>33815040</td>
+<td>33815041</td>
+</tr>
+<tr>
+<td>132091</td>
+<td>2.1019</td>
+<td>64</td>
+<td>ES calibration tool change</td>
+<td>ES 校准工具更换</td>
+<td>Place the calibration tool into the ejection system.</td>
+<td>将校准工具放入弹射系统。</td>
+<td>33815296</td>
+<td>33815297</td>
+</tr>
+<tr>
+<td>132092</td>
+<td>2.102</td>
+<td>64</td>
+<td>ES calibration tool change</td>
+<td>ES 校准工具更换</td>
+<td>Remove the calibration tool from the ejection system.</td>
+<td>从弹射系统中取出校准工具。</td>
+<td>33815552</td>
+<td>33815553</td>
+</tr>
+<tr>
+<td>132094</td>
+<td>2.1022</td>
+<td>67</td>
+<td>Partial processing does not<br>function without multiplication<br>matrix</td>
+<td>如果没有乘法矩阵，部分处理将无法进行</td>
+<td>Check the product settings for %1.</td>
+<td>检查 %1 的产品设置。</td>
+<td>33816064</td>
+<td>33816065</td>
+</tr>
+<tr>
+<td>132095</td>
+<td>2.1023</td>
+<td>67</td>
+<td>No dataset found</td>
+<td>未找到数据集</td>
+<td>There is no %1 dataset.</td>
+<td>没有%1数据集。</td>
+<td>33816320</td>
+<td>33816321</td>
+</tr>
+<tr>
+<td>132096</td>
+<td>2.1024</td>
+<td>67</td>
+<td>The size of the matrix multipli<br>cation is invalid</td>
+<td>矩阵乘法的大小无效</td>
+<td>Invalid matrix multiplication for %1. The number of columns<br>(%2) and rows (%3) must be at least 1.</td>
+<td>%1 的矩阵乘法无效。列数<br>(%2) 和行数 (%3) 必须至少为 1。</td>
+<td>33816576</td>
+<td>33816577</td>
+</tr>
+<tr>
+<td>132097</td>
+<td>2.1025</td>
+<td>67</td>
+<td>Invalid processing list</td>
+<td>无效的处理列表</td>
+<td>Invalid processing list (&gt;%1&lt;) for %2</td>
+<td>%2 的处理列表 (&gt;%1&lt;) 无效</td>
+<td>33816832</td>
+<td>33816833</td>
+</tr>
+<tr>
+<td>132098</td>
+<td>2.1026</td>
+<td>66</td>
+<td>The left slide fluxer cannot be<br>moved</td>
+<td>左侧滑动助焊剂无法移动</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33817088</td>
+<td>33817089</td>
+</tr>
+<tr>
+<td>132099</td>
+<td>2.1027</td>
+<td>66</td>
+<td>The right slide fluxer cannot be<br>moved</td>
+<td>右侧滑动焊剂器无法移动</td>
+<td>Repeat with OK or inform a service technician.</td>
+<td>重复上述操作，确定，或者通知服务技术人员。</td>
+<td>33817344</td>
+<td>33817345</td>
+</tr>
+<tr>
+<td>132100</td>
+<td>2.1028</td>
+<td>65</td>
+<td>Manually park left slide fluxer</td>
+<td>手动停放左滑动助焊剂</td>
+<td>The left slide fluxer is not configured. Move the pot all the<br>way left.</td>
+<td>左侧滑动焊剂槽未配置。将电位器移至最左侧。</td>
+<td>33817600</td>
+<td>33817601</td>
+</tr>
+<tr>
+<td>132101</td>
+<td>2.1029</td>
+<td>65</td>
+<td>Manually park right slide fluxer</td>
+<td>手动停放右滑动焊剂发生器</td>
+<td>The right slide fluxer is not configured. Move the pot all the<br>way right.</td>
+<td>右侧滑动焊剂槽未配置。将电位器移至最右侧。</td>
+<td>33817856</td>
+<td>33817857</td>
+</tr>
+<tr>
+<td>132102</td>
+<td>2.103</td>
+<td>64</td>
+<td>Start of the autocalibration</td>
+<td>开始自动校准</td>
+<td>1. Clean all black glass calibration plates, the BMC kit and<br>the BMC glass chip with a soft, dry cloth. 2. Place the BMC<br>glass chip with the patterns downwards in the cavity of the<br>BMC kit. 3. Ensure that all three necessary calibration tools<br>are present in the machine.</td>
+<td>1. 使用柔软的干布清洁所有黑色玻璃校准板、BMC 套件和<br>BMC 玻璃芯片。 2. 将 BMC<br>玻璃芯片图案朝下放入<br>BMC 套件的腔体中。 3. 确保机器中存在所有三个必要的校准工具。</td>
+<td>33818112</td>
+<td>33818113</td>
+</tr>
+<tr>
+<td>132104</td>
+<td>2.1032</td>
+<td>64</td>
+<td>Brightness adjustment failed</td>
+<td>亮度调节失败</td>
+<td>The necessary brightness could not be reached because of<br>possible aging of a light source. For optimal machine func<br>tion, change light %1 of camera %2 as soon as possible.</td>
+<td>由于光源可能老化，无法达到所需的亮度。为使机器发挥最佳功能，请尽快更换相机 %2 的灯 %1。</td>
+<td>33818624</td>
+<td>33818625</td>
+</tr>
+<tr>
+<td>132105</td>
+<td>2.1033</td>
+<td>66</td>
+<td>The transport system pusher<br>cannot be initialized</td>
+<td>运输系统推杆<br>无法初始化</td>
+<td>A transport unit is on the output line. Remove transport unit<br>and confirm with OK.</td>
+<td>输出线上有一个传输单元。移除传输单元<br>并单击“OK”确认。</td>
+<td>33818880</td>
+<td>33818881</td>
+</tr>
+<tr>
+<td>132106</td>
+<td>2.1034</td>
+<td>66</td>
+<td>The transport system pusher<br>cannot be initialized</td>
+<td>运输系统推杆<br>无法初始化</td>
+<td>Check the function of the assembly group or inform a service<br>technician.</td>
+<td>检查组装件的功能或通知服务技术人员。</td>
+<td>33819136</td>
+<td>33819137</td>
+</tr>
+<tr>
+<td>132107</td>
+<td>2.1035</td>
+<td>67</td>
+<td>Jammed transport unit in out<br>put system</td>
+<td>输出系统中的传输单元堵塞</td>
+<td></td>
+<td></td>
+<td>33819392</td>
+<td>33819393</td>
+</tr>
+<tr>
+<td>132108</td>
+<td>2.1036</td>
+<td>67</td>
+<td>Internal error</td>
+<td>内部错误</td>
+<td>Inconsistent state of machine with increased danger of crash.<br>Switch machine on/off to continue. If the error reoccurs,<br>please contact a software technician.</td>
+<td>机器状态不一致，崩溃风险增加。<br>打开/关闭机器以继续。如果错误再次出现，<br>请联系软件技术人员。</td>
+<td>33819648</td>
+<td>33819649</td>
+</tr>
+<tr>
+<td>132109</td>
+<td>2.1037</td>
+<td>67</td>
+<td>Production data missing</td>
+<td>生产数据缺失</td>
+<td>Production will be stopped.</td>
+<td>生产将停止。</td>
+<td>33819904</td>
+<td>33819905</td>
+</tr>
+<tr>
+<td>132110</td>
+<td>2.1038</td>
+<td>64</td>
+<td>Autocalibration successfully<br>completed</td>
+<td>自动校准已成功完成</td>
+<td>Save all data.</td>
+<td>保存所有数据。</td>
+<td>33820160</td>
+<td>33820161</td>
+</tr>
+<tr>
+<td>132111</td>
+<td>2.1039</td>
+<td>64</td>
+<td>The TS pusher cannot be raised</td>
+<td>TS 推杆无法升起</td>
+<td>Check the air pressure, vacuum and impulse valve sensors.</td>
+<td>检查气压、真空和脉冲阀传感器。</td>
+<td>33820416</td>
+<td>33820417</td>
+</tr>
+<tr>
+<td>132112</td>
+<td>2.104</td>
+<td>64</td>
+<td>The TS pusher cannot be low<br>ered</td>
+<td>TS 推杆无法降低</td>
+<td>Check the air pressure, vacuum and impulse valve sensors.</td>
+<td>检查气压、真空和脉冲阀传感器。</td>
+<td>33820672</td>
+<td>33820673</td>
+</tr>
+<tr>
+<td>132113</td>
+<td>2.1041</td>
+<td>66</td>
+<td>The TS pusher cannot be initial<br>ized</td>
+<td>TS 推送器无法初始化</td>
+<td>The stepping motor for the output line is not working. Check<br>the function of the assembly group or inform a service tech<br>nician.</td>
+<td>输出线的步进电机不工作。检查组装件的功能或通知服务技术人员。</td>
+<td>33820928</td>
+<td>33820929</td>
+</tr>
+<tr>
+<td>132114</td>
+<td>2.1042</td>
+<td>66</td>
+<td>The limit stop cannot move<br>upwards</td>
+<td>限位器无法向上移动</td>
+<td>Check the function of the assembly group or inform a service<br>technician.</td>
+<td>检查组装件的功能或通知服务技术人员。</td>
+<td>33821184</td>
+<td>33821185</td>
+</tr>
+<tr>
+<td>132115</td>
+<td>2.1043</td>
+<td>66</td>
+<td>The limit stop cannot move<br>downwards</td>
+<td>限位器无法向下移动</td>
+<td>Check the function of the assembly group or inform a service<br>technician.</td>
+<td>检查组装件的功能或通知服务技术人员。</td>
+<td>33821440</td>
+<td>33821441</td>
+</tr>
+<tr>
+<td>132116</td>
+<td>2.1044</td>
+<td>68</td>
+<td>End Assistant?</td>
+<td>结束助手？</td>
+<td></td>
+<td></td>
+<td>33821696</td>
+<td>33821697</td>
+</tr>
+<tr>
+<td>132117</td>
+<td>2.1045</td>
+<td>64</td>
+<td>Error on brightness measure<br>ment</td>
+<td>亮度测量错误</td>
+<td>The brightness of %1 of the %2 cannot be correctly mea<br>sured. Inform a service technician.</td>
+<td>无法正确测量 %2 中的 %1 的亮度。通知服务技术人员。</td>
+<td>33821952</td>
+<td>33821953</td>
+</tr>
+<tr>
+<td>132118</td>
+<td>2.1046</td>
+<td>66</td>
+<td>Machine door locking cannot be<br>activated</td>
+<td>机器门锁无法激活</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33822208</td>
+<td>33822209</td>
+</tr>
+<tr>
+<td>132119</td>
+<td>2.1047</td>
+<td>66</td>
+<td>Machine door locking cannot be<br>deactivated</td>
+<td>机器门锁无法停用</td>
+<td>Inform a service technician.</td>
+<td>通知服务技术人员。</td>
+<td>33822464</td>
+<td>33822465</td>
+</tr>
+<tr>
+<td>132120</td>
+<td>2.1048</td>
+<td>66</td>
+<td>Close all machine doors.</td>
+<td>关闭所有机器门。</td>
+<td>OK to continue. (CANCEL - stops production)</td>
+<td>确定继续。（取消 - 停止生产）</td>
+<td>33822720</td>
+<td>33822721</td>
+</tr>
+<tr>
+<td>132121</td>
+<td>2.1049</td>
+<td>66</td>
+<td>Wafer warming cannot be<br>switched on/off.</td>
+<td>无法打开/关闭晶圆加热功能。</td>
+<td>OK - try again.</td>
+<td>好的 - 再试一次。</td>
+<td>33822976</td>
+<td>33822977</td>
+</tr>
+<tr>
+<td>132122</td>
+<td>2.105</td>
+<td>64</td>
+<td>Correction necessary</td>
+<td>需要纠正</td>
+<td>Correct the position over the bond-force sensor with the<br>manipulator and confirm with OK.</td>
+<td>使用操纵器校正键合力传感器的位置，并按 OK 确认。</td>
+<td>33823232</td>
+<td>33823233</td>
+</tr>
+<tr>
+<td>132123</td>
+<td>2.1051</td>
+<td>64</td>
+<td>Test</td>
+<td>测试</td>
+<td>My kind of stepping.</td>
+<td>我喜欢这种步伐。</td>
+<td>33823488</td>
+<td>33823489</td>
+</tr>
+<tr>
+<td>132124</td>
+<td>2.1052</td>
+<td>64</td>
+<td>The touchdown sensor can now<br>be set.</td>
+<td>现在可以设置着陆传感器了。</td>
+<td></td>
+<td></td>
+<td>33823744</td>
+<td>33823745</td>
+</tr>
+<tr>
+<td>132125</td>
+<td>2.1053</td>
+<td>68</td>
+<td>Has the touchdown sensor been<br>set?</td>
+<td>接地传感器是否已设置？</td>
+<td></td>
+<td></td>
+<td>33824000</td>
+<td>33824001</td>
+</tr>
+<tr>
+<td>132126</td>
+<td>2.1054</td>
+<td>64</td>
+<td>Touchdown sensor</td>
+<td>接地传感器</td>
+<td>Signal has been set in a tolerance range of %i [micro]m</td>
+<td>信号已设置在 %i [micro]m 的容差范围内</td>
+<td>33824256</td>
+<td>33824257</td>
+</tr>
+<tr>
+<td>132127</td>
+<td>2.1055</td>
+<td>66</td>
+<td>Touchdown sensor error</td>
+<td>接地传感器错误</td>
+<td>The touchdown sensor was not correctly set. Repeat process.</td>
+<td>接地传感器设置不正确。请重复此过程。</td>
+<td>33824512</td>
+<td>33824513</td>
+</tr>
+<tr>
+<td>132128</td>
+<td>2.1056</td>
+<td>67</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>The component (%1) is still on the left bonding head.</td>
+<td>元件（%1）仍在左侧焊接头上。</td>
+<td>33824768</td>
+<td>33824769</td>
+</tr>
+<tr>
+<td>132129</td>
+<td>2.1057</td>
+<td>67</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>Component (%1) on left bonding head was lost. Remove it<br>from the machine.</td>
+<td>左侧焊接头上的部件 (%1) 丢失。请将其从机器上移除。</td>
+<td>33825024</td>
+<td>33825025</td>
+</tr>
+<tr>
+<td>132130</td>
+<td>2.1058</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>The component (%1) is still on the left bonding head. Re<br>move it manually.</td>
+<td>元件(%1)仍在左侧焊接头上。请手动将其移除。</td>
+<td>33825280</td>
+<td>33825281</td>
+</tr>
+<tr>
+<td>132131</td>
+<td>2.1059</td>
+<td>67</td>
+<td>Position limit exceeded</td>
+<td>超出持仓限制</td>
+<td>The target position %1 mm cannot be moved to with axis<br>&lt;%2&gt; because it is outside the programmed limits of %3<br>mm and %4 mm.</td>
+<td>无法使用轴<br>&lt;%2&gt; 移动到目标位置 %1 毫米，因为它超出了编程限制 %3<br>毫米和 %4 毫米。</td>
+<td>33825536</td>
+<td>33825537</td>
+</tr>
+<tr>
+<td>132132</td>
+<td>2.106</td>
+<td>67</td>
+<td>Tool conflict on the left flip unit</td>
+<td>左翻盖单元工具冲突</td>
+<td>Flip tool %1 cannot be used for component %2. Please<br>change the tool on the left flip unit.</td>
+<td>翻转工具 %1 不能用于组件 %2。请<br>更换左侧翻转单元上的工具。</td>
+<td>33825792</td>
+<td>33825793</td>
+</tr>
+<tr>
+<td>132133</td>
+<td>2.1061</td>
+<td>67</td>
+<td>Tool conflict on the right flip<br>unit</td>
+<td>右侧翻转单元上的工具冲突</td>
+<td>Flip tool %1 cannot be used for component %2. Please<br>change the tool on the right flip unit.</td>
+<td>翻转工具 %1 不能用于组件 %2。请<br>更换右侧翻转单元上的工具。</td>
+<td>33826048</td>
+<td>33826049</td>
+</tr>
+<tr>
+<td>132134</td>
+<td>2.1062</td>
+<td>67</td>
+<td>Dataset reference error</td>
+<td>数据集引用错误</td>
+<td>Configure the necessary flip tool for the left flip unit.</td>
+<td>为左翻转单元配置必要的翻转工具。</td>
+<td>33826304</td>
+<td>33826305</td>
+</tr>
+<tr>
+<td>132135</td>
+<td>2.1063</td>
+<td>67</td>
+<td>Dataset reference error</td>
+<td>数据集引用错误</td>
+<td>Configure the necessary flip tool for the right flip unit.</td>
+<td>为右翻转单元配置必要的翻转工具。</td>
+<td>33826560</td>
+<td>33826561</td>
+</tr>
+<tr>
+<td>132136</td>
+<td>2.1064</td>
+<td>66</td>
+<td>The wafer start position cannot<br>be found</td>
+<td>找不到晶圆起始位置</td>
+<td>Select option and confirm.</td>
+<td>选择选项并确认。</td>
+<td>33826816</td>
+<td>33826817</td>
+</tr>
+<tr>
+<td>132138</td>
+<td>2.1066</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>Left bonding head lost a component during adjust (%1).<br>Remove it from the machine.</td>
+<td>左粘合头在调整过程中丢失了一个组件 (%1)。<br>将其从机器上移除。</td>
+<td>33827328</td>
+<td>33827329</td>
+</tr>
+<tr>
+<td>132141</td>
+<td>2.1069</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>The component (%1) is still on the left bonding head during<br>component transfer. Select option and confirm.</td>
+<td>元件传送时，元件 (%1) 仍在左侧焊接头上。选择选项并确认。</td>
+<td>33828096</td>
+<td>33828097</td>
+</tr>
+<tr>
+<td>132142</td>
+<td>2.107</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>Component (%1) on left bonding head was lost before dip<br>ping. Remove it from the machine.</td>
+<td>左侧焊接头上的元件 (%1) 在浸入前丢失。将其从机器上移除。</td>
+<td>33828352</td>
+<td>33828353</td>
+</tr>
+<tr>
+<td>132143</td>
+<td>2.1071</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>Component (%1) on left bonding head was lost before FOCT<br>scan. Remove it from the machine.</td>
+<td>左侧焊接头上的部件 (%1) 在 FOCT 扫描前丢失。请将其从机器上移除。</td>
+<td>33828608</td>
+<td>33828609</td>
+</tr>
+<tr>
+<td>132144</td>
+<td>2.1072</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>Component (%1) on left bonding head was lost before re<br>verse side measurement. Remove it from the machine.</td>
+<td>左侧焊接头上的元件 (%1) 在反向测量前丢失。将其从机器上移除。</td>
+<td>33828864</td>
+<td>33828865</td>
+</tr>
+<tr>
+<td>132145</td>
+<td>2.1073</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>Component (%1) on left bonding head was lost before bond<br>ing. Remove it from the machine.</td>
+<td>左侧粘合头上的部件 (%1) 在粘合前丢失。将其从机器上移除。</td>
+<td>33829120</td>
+<td>33829121</td>
+</tr>
+<tr>
+<td>132148</td>
+<td>2.1076</td>
+<td>67</td>
+<td>Missing component reference</td>
+<td>缺少组件参考</td>
+<td>There is no component referenced in the bonding position<br>dataset: %1</td>
+<td>粘合位置数据集中没有引用任何组件：%1</td>
+<td>33829888</td>
+<td>33829889</td>
+</tr>
+<tr>
+<td>132149</td>
+<td>2.1077</td>
+<td>65</td>
+<td>Left bonding head - collision<br>danger</td>
+<td>左焊接头 - 碰撞<br>危险</td>
+<td>The left bonding head is in a position where it is in danger of<br>collision. Move it to another position.</td>
+<td>左侧焊接头处于有碰撞危险的位置。<br>请将其移至其他位置。</td>
+<td>33830144</td>
+<td>33830145</td>
+</tr>
+<tr>
+<td>132150</td>
+<td>2.1078</td>
+<td>66</td>
+<td>Component rejection</td>
+<td>元件拒收</td>
+<td>How should the component (%1) on the left bonding head<br>be removed?</td>
+<td>左侧焊接头上的元件（%1）应该如何拆除？</td>
+<td>33830400</td>
+<td>33830401</td>
+</tr>
+<tr>
+<td>132151</td>
+<td>2.1079</td>
+<td>66</td>
+<td>Component pickup</td>
+<td>元件拾取</td>
+<td>Remove the component (%1) manually from the left bonding<br>head.</td>
+<td>从左侧焊接头手动取出元件 (%1)。</td>
+<td>33830656</td>
+<td>33830657</td>
+</tr>
+<tr>
+<td>132152</td>
+<td>2.108</td>
+<td>64</td>
+<td>Ejection system missing</td>
+<td>弹射系统缺失</td>
+<td>There is no ejection system in the machine.</td>
+<td>机器内没有弹射系统。</td>
+<td>33830912</td>
+<td>33830913</td>
+</tr>
+<tr>
+<td>132153</td>
+<td>2.1081</td>
+<td>64</td>
+<td>Name entered already in use.</td>
+<td>输入的名称已被使用。</td>
+<td></td>
+<td></td>
+<td>33831168</td>
+<td>33831169</td>
+</tr>
+<tr>
+<td>132154</td>
+<td>2.1082</td>
+<td>66</td>
+<td>Component processing</td>
+<td>组件处理</td>
+<td>Is the component (%1) on the left bonding head to be pro<br>cessed?</td>
+<td>左侧焊接头上的元件(%1)是否需要加工？</td>
+<td>33831424</td>
+<td>33831425</td>
+</tr>
+<tr>
+<td>132157</td>
+<td>2.1085</td>
+<td>65</td>
+<td>Component loss</td>
+<td>元件损失</td>
+<td>Component (%1) on left bonding head was lost. Remove it<br>from the machine.</td>
+<td>左侧焊接头上的部件 (%1) 丢失。请将其从机器上移除。</td>
+<td>33832192</td>
+<td>33832193</td>
+</tr>
+<tr>
+<td>132158</td>
+<td>2.1086</td>
+<td>65</td>
+<td>BMC component loss</td>
+<td>BMC元件损失</td>
+<td>The BMC component (%1) on the left bonding head was<br>lost. Place it back in the BMC kit storage position.</td>
+<td>左侧焊接头上的BMC部件(%1)丢失。请将其放回BMC套件存放位置。</td>
+<td>33832448</td>
+<td>33832449</td>
+</tr>
+<tr>
+<td>132159</td>
+<td>2.1087</td>
+<td>64</td>
+<td>Tool reference error</td>
+<td>工具引用错误</td>
+<td>A tool has been referenced in the tool bench twice.</td>
+<td>某个工具已在工具台中被引用两次。</td>
+<td>33832704</td>
+<td>33832705</td>
+</tr>
+<tr>
+<td>132160</td>
+<td>2.1088</td>
+<td>64</td>
+<td>Product change</td>
+<td>产品变更</td>
+<td>Configure the machine with the necessary tools and establish<br>the magazine filling level.</td>
+<td>为机器配置必要的工具并建立弹匣填充水平。</td>
+<td>33832960</td>
+<td>33832961</td>
+</tr>
+<tr>
+<td>132161</td>
+<td>2.1089</td>
+<td>66</td>
+<td>Component carrier error</td>
+<td>分量载波错误</td>
+<td>The central component cannot be found. Row: %1 Column:<br>%2 Select option and confirm.</td>
+<td>找不到中心组件。行：%1 列：<br>%2 选择选项并确认。</td>
+<td>33833216</td>
+<td>33833217</td>
+</tr>
+<tr>
+<td>132162</td>
+<td>2.109</td>
+<td>66</td>
+<td>Component carrier error</td>
+<td>分量载波错误</td>
+<td>The central component cannot be reached. Row: %1 Col<br>umn: %2 Select option and confirm.</td>
+<td>无法到达中心组件。行：%1 列：%2 选择选项并确认。</td>
+<td>33833472</td>
+<td>33833473</td>
+</tr>
+<tr>
+<td>132163</td>
+<td>2.1091</td>
+<td>66</td>
+<td>Component carrier error</td>
+<td>分量载波错误</td>
+<td>The central component cannot be searched for outside the<br>wafer. Row: %1 Column: %2 Select option and confirm.</td>
+<td>无法在晶圆外搜索中心元件。行：%1 列：%2 选择选项并确认。</td>
+<td>33833728</td>
+<td>33833729</td>
+</tr>
+<tr>
+<td>132164</td>
+<td>2.1092</td>
+<td>66</td>
+<td>Component carrier change<br>stopped - collision danger</td>
+<td>组件载体变更<br>停止 - 碰撞危险</td>
+<td>Remove the component carrier from the machine for safety<br>reasons unless it is in the magazine or clamped on the wafer<br>table.</td>
+<td>出于安全原因，请从机器上移除元件载体，除非它在弹匣中或夹在晶圆台上。</td>
+<td>33833984</td>
+<td>33833985</td>
+</tr>
+<tr>
+<td>132167</td>
+<td>2.1095</td>
+<td>66</td>
+<td>Bonding error</td>
+<td>粘合错误</td>
+<td>The component (%1) is still on the left bonding head. Select<br>option and confirm.</td>
+<td>元件(%1)仍在左侧焊接头上。选择<br>选项并确认。</td>
+<td>33834752</td>
+<td>33834753</td>
+</tr>
+<tr>
+<td>132168</td>
+<td>2.1096</td>
+<td>66</td>
+<td>Component carrier loading failed</td>
+<td>分量载波加载失败</td>
+<td>Select where you have manually positioned the component<br>carrier.</td>
+<td>选择您手动放置元件载体的位置。</td>
+<td>33835008</td>
+<td>33835009</td>
+</tr>
+<tr>
+<td>132169</td>
+<td>2.1097</td>
+<td>66</td>
+<td>Push back component carrier</td>
+<td>后推式部件运输车</td>
+<td>Check that there is a correctly clamped wafer on the wafer<br>holder. Select option and confirm.</td>
+<td>检查晶圆支架上是否正确夹紧了晶圆。选择选项并确认。</td>
+<td>33835264</td>
+<td>33835265</td>
+</tr>
+<tr>
+<td>132170</td>
+<td>2.1098</td>
+<td>66</td>
+<td>Component carrier was lost<br>while pushing back</td>
+<td>组件载体在推回时丢失</td>
+<td>Select where you have manually positioned the component<br>carrier.</td>
+<td>选择您手动放置元件载体的位置。</td>
+<td>33835520</td>
+<td>33835521</td>
+</tr>
+<tr>
+<td>132172</td>
+<td>2.11</td>
+<td>68</td>
+<td>Have the requirements for the<br>calibration Assistant been ful<br>filled?</td>
+<td>校准助理的要求是否已得到满足？</td>
+<td>1. Autocalibration has been successfully carried out (i.e.<br>positions of glass marks are known) 2. Glass mark on wafer<br>table is clean</td>
+<td>1. 自动校准已成功完成（即玻璃标记的位置已知） 2. 晶圆台面上的玻璃标记干净</td>
+<td>33836032</td>
+<td>33836033</td>
+</tr>
+<tr>
+<td>132173</td>
+<td>2.1101</td>
+<td>68</td>
+<td>Have the requirements for the<br>calibration Assistant been ful<br>filled?</td>
+<td>校准助理的要求是否已得到满足？</td>
+<td>1. Autocalibration has been successfully carried out (i.e.<br>positions of glass marks are known) 2. Glass mark on UC<br>tool is clean</td>
+<td>1. 自动校准已成功完成（即玻璃标记的位置已知）2. UC 工具上的玻璃标记干净</td>
+<td>33836288</td>
+<td>33836289</td>
+</tr>
+<tr>
+<td>132174</td>
+<td>2.1102</td>
+<td>68</td>
+<td>Have the requirements for the<br>calibration Assistant been ful<br>filled?</td>
+<td>校准助理的要求是否已得到满足？</td>
+<td>1. Autocalibration has been successfully carried out (i.e.<br>positions of glass marks are known) 2. Glass mark on G0<br>origin is clean</td>
+<td>1. 自动校准已成功完成（即玻璃标记的位置已知） 2. G0 原点上的玻璃标记干净</td>
+<td>33836544</td>
+<td>33836545</td>
+</tr>
+<tr>
+<td>132175</td>
+<td>2.1103</td>
+<td>67</td>
+<td>Brightness not achieved</td>
+<td>未达到亮度</td>
+<td>For the brightness calibration for the %1 the necessary<br>brightness was not reached. Arrange for the lighting unit<br>to be changed.</td>
+<td>对于 %1 的亮度校准，未达到必要的<br>亮度。安排更换照明装置<br>。</td>
+<td>33836800</td>
+<td>33836801</td>
+</tr>
+<tr>
+<td>132177</td>
+<td>2.1105</td>
+<td>64</td>
+<td>Component carrier cannot be<br>clamped by wafer gripper.</td>
+<td>晶圆夹持器无法夹住元件载体。</td>
+<td>Confirm this message to be able to resolve the error.</td>
+<td>确认此消息以便能够解决错误。</td>
+<td>33837312</td>
+<td>33837313</td>
+</tr>
+<tr>
+<td>132178</td>
+<td>2.1106</td>
+<td>67</td>
+<td>Offset of the correction line is<br>less than zero</td>
+<td>校正线的偏移量<br>小于零</td>
+<td>Clean the calibration marks and try again.</td>
+<td>清洁校准标记并重试。</td>
+<td>33837568</td>
+<td>33837569</td>
+</tr>
+<tr>
+<td>132179</td>
+<td>2.1107</td>
+<td>67</td>
+<td>Offset of the correction line is<br>greater than 999</td>
+<td>校正线偏移量<br>大于 999</td>
+<td>Clean the calibration marks and try again.</td>
+<td>清洁校准标记并重试。</td>
+<td>33837824</td>
+<td>33837825</td>
+</tr>
+<tr>
+<td>132180</td>
+<td>2.1108</td>
+<td>66</td>
+<td>Touchdown failed</td>
+<td>触地失败</td>
+<td>The touchdown sensor is not correctly set.</td>
+<td>接地传感器设置不正确。</td>
+<td>33838080</td>
+<td>33838081</td>
+</tr>
+<tr>
+<td>132181</td>
+<td>2.1109</td>
+<td>66</td>
+<td>Remove the tool from the bond<br>ing head.</td>
+<td>从焊接头上取下工具。</td>
+<td></td>
+<td></td>
+<td>33838336</td>
+<td>33838337</td>
+</tr>
+<tr>
+<td>132183</td>
+<td>2.1111</td>
+<td>68</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>Is there a component on the left flip tool?</td>
+<td>左翻转工具上有一个组件吗？</td>
+<td>33838848</td>
+<td>33838849</td>
+</tr>
+<tr>
+<td>132184</td>
+<td>2.1112</td>
+<td>68</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>Is there a component on the right flip tool?</td>
+<td>右侧翻转工具上有组件吗？</td>
+<td>33839104</td>
+<td>33839105</td>
+</tr>
+<tr>
+<td>132185</td>
+<td>2.1113</td>
+<td>65</td>
+<td>Machine being initialized</td>
+<td>机器正在初始化</td>
+<td>In the case of collision danger, press CANCEL for an emer<br>gency stop or use the EMERGENCY STOP button.</td>
+<td>如果有碰撞危险，请按“取消”紧急停止，或使用紧急停止按钮。</td>
+<td>33839360</td>
+<td>33839361</td>
+</tr>
+<tr>
+<td>132186</td>
+<td>2.1114</td>
+<td>64</td>
+<td>Tool selection</td>
+<td>工具选择</td>
+<td>Select the tool that is currently on the left bonding head</td>
+<td>选择当前左侧焊接头上的工具</td>
+<td>33839616</td>
+<td>33839617</td>
+</tr>
+<tr>
+<td>132187</td>
+<td>2.1115</td>
+<td>64</td>
+<td>Tool selection</td>
+<td>工具选择</td>
+<td>Select the tool that is currently on the right bonding head</td>
+<td>选择当前位于右侧焊接头上的工具</td>
+<td>33839872</td>
+<td>33839873</td>
+</tr>
+<tr>
+<td>132189</td>
+<td>2.1117</td>
+<td>67</td>
+<td>Component is not fully pro<br>grammed</td>
+<td>组件未完全编程</td>
+<td>Without component recognition no components can be<br>supplied.</td>
+<td>如果没有元件识别，就无法供应任何元件。</td>
+<td>33840384</td>
+<td>33840385</td>
+</tr>
+<tr>
+<td>132190</td>
+<td>2.1118</td>
+<td>64</td>
+<td>Flux drying out</td>
+<td>助焊剂干燥</td>
+<td>The slide fluxer pots have not been moved for %1 minutes.<br>Start the pot movement with the help of the toolbox or fill<br>them with new flux.</td>
+<td>滑动焊剂罐已 %1 分钟没有移动。<br>借助工具箱启动焊剂罐移动或<br>向其中填充新的焊剂。</td>
+<td>33840640</td>
+<td>33840641</td>
+</tr>
+<tr>
+<td>132191</td>
+<td>2.1119</td>
+<td>68</td>
+<td>Would you like to heat the<br>wafer?</td>
+<td>您想加热一下<br>薄饼吗？</td>
+<td>If the wafer is stretched, it must be warmed before returning<br>it to the magazine to shrink the film.</td>
+<td>如果晶圆被拉伸，则必须先加热，然后将其放回料盒中，以收缩薄膜。</td>
+<td>33840896</td>
+<td>33840897</td>
+</tr>
+<tr>
+<td>132192</td>
+<td>2.112</td>
+<td>64</td>
+<td>Attach touchdown tool to right<br>bonding head</td>
+<td>将触地工具安装到右侧焊接头上</td>
+<td></td>
+<td></td>
+<td>33841152</td>
+<td>33841153</td>
+</tr>
+<tr>
+<td>132193</td>
+<td>2.1121</td>
+<td>64</td>
+<td>Attach UC tool to right bonding<br>head.</td>
+<td>将 UC 工具安装到右侧焊接头上。</td>
+<td></td>
+<td></td>
+<td>33841408</td>
+<td>33841409</td>
+</tr>
+<tr>
+<td>132194</td>
+<td>2.1122</td>
+<td>66</td>
+<td>Tool change</td>
+<td>工具更换</td>
+<td>Attach tool %1 to the right bonding head.</td>
+<td>将工具%1 连接至右侧焊接头。</td>
+<td>33841664</td>
+<td>33841665</td>
+</tr>
+<tr>
+<td>132195</td>
+<td>2.1123</td>
+<td>67</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>The component (%1) is still on the right bonding head.</td>
+<td>元件（%1）仍在右侧焊接头上。</td>
+<td>33841920</td>
+<td>33841921</td>
+</tr>
+<tr>
+<td>132196</td>
+<td>2.1124</td>
+<td>67</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>Component (%1) on the right bonding head was lost. Re<br>move it from the machine.</td>
+<td>右侧焊接头上的部件 (%1) 丢失。请将其从机器上移除。</td>
+<td>33842176</td>
+<td>33842177</td>
+</tr>
+<tr>
+<td>132197</td>
+<td>2.1125</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>The component (%1) is still on the right bonding head.<br>Remove it manually.</td>
+<td>元件 (%1) 仍在右侧焊接头上。<br>请手动将其移除。</td>
+<td>33842432</td>
+<td>33842433</td>
+</tr>
+<tr>
+<td>132198</td>
+<td>2.1126</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>The component on the right bonding head was lost during<br>the adjust. Remove it from the machine.</td>
+<td>调整过程中，右侧焊接头上的元件丢失。<br>请将其从机器上移除。</td>
+<td>33842688</td>
+<td>33842689</td>
+</tr>
+<tr>
+<td>132199</td>
+<td>2.1127</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>The component (%1) is still on the right bonding head dur<br>ing component transfer. Select option and confirm.</td>
+<td>元件传送过程中，元件 (%1) 仍在右侧焊接头上。选择选项并确认。</td>
+<td>33842944</td>
+<td>33842945</td>
+</tr>
+<tr>
+<td>132200</td>
+<td>2.1128</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>Component (%1) on the right bonding head was lost before<br>dipping. Remove it from the machine.</td>
+<td>右侧焊接头上的部件 (%1) 在浸料前丢失。将其从机器上移除。</td>
+<td>33843200</td>
+<td>33843201</td>
+</tr>
+<tr>
+<td>132201</td>
+<td>2.1129</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>The component (%1) on the right bonding head was lost<br>before FOCT scan. Remove it from the machine.</td>
+<td>右焊接头上的部件 (%1) 在 FOCT 扫描前丢失。<br>请将其从机器上移除。</td>
+<td>33843456</td>
+<td>33843457</td>
+</tr>
+<tr>
+<td>132202</td>
+<td>2.113</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>The component (%1) on the right bonding head was lost be<br>fore reverse side measurement. Remove it from the machine.</td>
+<td>右焊接头上的元件 (%1) 在反向测量之前丢失。<br>请将其从机器上移除。</td>
+<td>33843712</td>
+<td>33843713</td>
+</tr>
+<tr>
+<td>132203</td>
+<td>2.1131</td>
+<td>66</td>
+<td>Component check</td>
+<td>元件检查</td>
+<td>The component (%1) on the right bonding head was lost<br>before bonding. Remove it from the machine.</td>
+<td>右侧焊接头上的部件 (%1) 在焊接前丢失。请将其从机器上移除。</td>
+<td>33843968</td>
+<td>33843969</td>
+</tr>
+<tr>
+<td>132204</td>
+<td>2.1132</td>
+<td>65</td>
+<td>Right bonding head - crash<br>hazard!</td>
+<td>右焊接头 - 碰撞危险！</td>
+<td>Move the bonding head to a different position.</td>
+<td>将焊接头移动到不同的位置。</td>
+<td>33844224</td>
+<td>33844225</td>
+</tr>
+<tr>
+<td>132205</td>
+<td>2.1133</td>
+<td>66</td>
+<td>Component reject selection</td>
+<td>元件拒收选择</td>
+<td>How should the component (%1) on the right bonding head<br>be removed? Select option and confirm.</td>
+<td>右侧焊接头上的元件（%1）应如何拆除？选择选项并确认。</td>
+<td>33844480</td>
+<td>33844481</td>
+</tr>
+<tr>
+<td>132206</td>
+<td>2.1134</td>
+<td>66</td>
+<td>Component pickup</td>
+<td>元件拾取</td>
+<td>Remove the component (%1) manually from the right bond<br>ing head.</td>
+<td>手动从右侧焊接头上取下元件 (%1)。</td>
+<td>33844736</td>
+<td>33844737</td>
+</tr>
+<tr>
+<td>132207</td>
+<td>2.1135</td>
+<td>66</td>
+<td>Component processing</td>
+<td>组件处理</td>
+<td>Is the component (%1) on the right bonding head to be<br>processed?</td>
+<td>右侧焊接头上的元件（%1）是否需要加工？</td>
+<td>33844992</td>
+<td>33844993</td>
+</tr>
+<tr>
+<td>132208</td>
+<td>2.1136</td>
+<td>66</td>
+<td>Component processing</td>
+<td>组件处理</td>
+<td>Is the component (%1) on the left flip tool to be processed?</td>
+<td>左侧翻转工具上的元件（%1）是否需要处理？</td>
+<td>33845248</td>
+<td>33845249</td>
+</tr>
+<tr>
+<td>132209</td>
+<td>2.1137</td>
+<td>66</td>
+<td>Component processing</td>
+<td>组件处理</td>
+<td>Is the component (%1) on the right flip tool to be pro<br>cessed?</td>
+<td>右侧翻转工具上的元件 (%1) 是否需要处理？</td>
+<td>33845504</td>
+<td>33845505</td>
+</tr>
+<tr>
+<td>132210</td>
+<td>2.1138</td>
+<td>65</td>
+<td>Component lost</td>
+<td>部件丢失</td>
+<td>The component (%1) on the right bonding head was lost.<br>Remove it from the machine.</td>
+<td>右侧焊接头上的部件 (%1) 丢失。<br>将其从机器上移除。</td>
+<td>33845760</td>
+<td>33845761</td>
+</tr>
+<tr>
+<td>132211</td>
+<td>2.1139</td>
+<td>65</td>
+<td>BMC component loss</td>
+<td>BMC元件损失</td>
+<td>The BMC component (%1) on the right bonding head was<br>lost. Place it back in the BMC kit storage position.</td>
+<td>右侧焊接头上的BMC部件(%1)丢失。请将其放回BMC套件存放位置。</td>
+<td>33846016</td>
+<td>33846017</td>
+</tr>
+<tr>
+<td>132212</td>
+<td>2.114</td>
+<td>66</td>
+<td>Bonding error right</td>
+<td>粘合错误权</td>
+<td>The component (%1) is still on the right bonding head.<br>Select option and confirm.</td>
+<td>元件 (%1) 仍在右侧焊接头上。<br>选择选项并确认。</td>
+<td>33846272</td>
+<td>33846273</td>
+</tr>
+<tr>
+<td>132216</td>
+<td>2.1144</td>
+<td>64</td>
+<td>Assistant cancelled</td>
+<td>助理已取消</td>
+<td>Initialize the machine.</td>
+<td>初始化机器。</td>
+<td>33847296</td>
+<td>33847297</td>
+</tr>
+<tr>
+<td>132217</td>
+<td>2.1145</td>
+<td>66</td>
+<td>Component carrier error</td>
+<td>分量载波错误</td>
+<td>The start component cannot be searched for outside the<br>wafer. Row: %1 Column: %2 Select option and confirm.</td>
+<td>无法在晶圆外搜索起始元件。行：%1 列：%2 选择选项并确认。</td>
+<td>33847552</td>
+<td>33847553</td>
+</tr>
+<tr>
+<td>132218</td>
+<td>2.1146</td>
+<td>66</td>
+<td>Component carrier error</td>
+<td>分量载波错误</td>
+<td>The start component cannot be found. Row: %1 Column:<br>%2 Select option and confirm.</td>
+<td>找不到起始组件。行：%1 列：<br>%2 选择选项并确认。</td>
+<td>33847808</td>
+<td>33847809</td>
+</tr>
+<tr>
+<td>132219</td>
+<td>2.1147</td>
+<td>66</td>
+<td>Component carrier error</td>
+<td>分量载波错误</td>
+<td>The start component cannot be reached. Row: %1 Column:<br>%2 Select option and confirm.</td>
+<td>无法到达起始组件。行：%1 列：<br>%2 选择选项并确认。</td>
+<td>33848064</td>
+<td>33848065</td>
+</tr>
+<tr>
+<td>132220</td>
+<td>2.1148</td>
+<td>66</td>
+<td>Component carrier error</td>
+<td>分量载波错误</td>
+<td>The start component cannot be reached. Row: %1 Column:<br>%2 Select option and confirm.</td>
+<td>无法到达起始组件。行：%1 列：<br>%2 选择选项并确认。</td>
+<td>33848320</td>
+<td>33848321</td>
+</tr>
+<tr>
+<td>132221</td>
+<td>2.1149</td>
+<td>68</td>
+<td>Intervene in component process<br>ing?</td>
+<td>干预组件处理？</td>
+<td>Row: %1 Column: %2 Select option and confirm.</td>
+<td>行：%1 列：%2 选择选项并确认。</td>
+<td>33848576</td>
+<td>33848577</td>
+</tr>
+<tr>
+<td>132222</td>
+<td>2.115</td>
+<td>66</td>
+<td>Component check error</td>
+<td>元件检查错误</td>
+<td>The component (%1) on the left bonding head was lost<br>during bonding preparation. Remove it from the machine.</td>
+<td>左侧粘合头上的部件 (%1) 在粘合准备过程中丢失。<br>请将其从机器上移除。</td>
+<td>33848832</td>
+<td>33848833</td>
+</tr>
+<tr>
+<td>132223</td>
+<td>2.1151</td>
+<td>66</td>
+<td>Component check error</td>
+<td>元件检查错误</td>
+<td>The component (%1) on the right bonding head was lost<br>during bonding preparation. Remove it from the machine.</td>
+<td>右焊接头上的部件 (%1) 在焊接准备过程中丢失。<br>请将其从机器上移除。</td>
+<td>33849088</td>
+<td>33849089</td>
+</tr>
+<tr>
+<td>132224</td>
+<td>2.1152</td>
+<td>68</td>
+<td>IFX lot end: run line empty<br>before starting the next lot?</td>
+<td>IFX 批次结束：运行线为空<br>才开始下一批次？</td>
+<td>NO - enter lot data for new lot begin immediately.</td>
+<td>否——立即输入新批次的批次数据。</td>
+<td>33849344</td>
+<td>33849345</td>
+</tr>
+<tr>
+<td>132225</td>
+<td>2.1153</td>
+<td>66</td>
+<td>Component check error</td>
+<td>元件检查错误</td>
+<td>The component (%1) on the left flip tool was lost or was<br>not ejected. OK to continue (CANCEL - machine must be<br>initialized)</td>
+<td>左侧翻转工具上的组件 (%1) 丢失或未弹出。确定继续（取消 - 必须初始化机器）</td>
+<td>33849600</td>
+<td>33849601</td>
+</tr>
+<tr>
+<td>132226</td>
+<td>2.1154</td>
+<td>66</td>
+<td>Component check error</td>
+<td>元件检查错误</td>
+<td>The component (%1) on the right flip tool was lost or was<br>not ejected. OK to continue (CANCEL - machine must be<br>initialized)</td>
+<td>右侧翻转工具上的组件 (%1) 丢失或未弹出。单击“确定”继续（取消 - 必须初始化机器）</td>
+<td>33849856</td>
+<td>33849857</td>
+</tr>
+<tr>
+<td>132227</td>
+<td>2.1155</td>
+<td>68</td>
+<td>TS initialization</td>
+<td>TS 初始化</td>
+<td>Do you want to delete the traceability data?</td>
+<td>是否删除追溯数据？</td>
+<td>33850112</td>
+<td>33850113</td>
+</tr>
+<tr>
+<td>132228</td>
+<td>2.1156</td>
+<td>64</td>
+<td>The selected wafer size is incor<br>rect.</td>
+<td>所选晶圆尺寸不正确。</td>
+<td></td>
+<td></td>
+<td>33850368</td>
+<td>33850369</td>
+</tr>
+<tr>
+<td>132229</td>
+<td>2.1157</td>
+<td>65</td>
+<td>Park wafer transfer system<br>manually</td>
+<td>停放晶圆传送系统<br>手动</td>
+<td>The wafer transfer system is not configured. Move the arm<br>of the wafer transfer system all the way up.</td>
+<td>晶圆传送系统未配置。将晶圆传送系统的臂<br>一直向上移动。</td>
+<td>33850624</td>
+<td>33850625</td>
+</tr>
+<tr>
+<td>132230</td>
+<td>2.1158</td>
+<td>66</td>
+<td>Slot scan in wafer magazine<br>could not be ended</td>
+<td>晶圆匣中的槽口扫描<br>无法结束</td>
+<td>OK to continue automatic slot scan. (CANCEL - cancels the<br>process)</td>
+<td>确定以继续自动插槽扫描。（取消 - 取消<br>过程）</td>
+<td>33850880</td>
+<td>33850881</td>
+</tr>
+<tr>
+<td>132231</td>
+<td>2.1159</td>
+<td>66</td>
+<td>The motor switch is not working<br>correctly.</td>
+<td>电机开关工作不正常。</td>
+<td>Check the electrics. OK to repeat. (CANCEL - stops produc<br>tion).</td>
+<td>检查电气设备。确定重复。（取消 - 停止生产）。</td>
+<td>33851136</td>
+<td>33851137</td>
+</tr>
+<tr>
+<td>132232</td>
+<td>2.116</td>
+<td>66</td>
+<td>Operating error</td>
+<td>操作误差</td>
+<td>Close the door. OK to repeat (CANCEL - stops production).</td>
+<td>关上门。确定重复（取消 - 停止生产）。</td>
+<td>33851392</td>
+<td>33851393</td>
+</tr>
+<tr>
+<td>132233</td>
+<td>2.1161</td>
+<td>66</td>
+<td>Door locking was not activated</td>
+<td>门锁未启动</td>
+<td>Ensure the door is correctly closed and check the valve con<br>trol. OK to repeat (CANCEL - stops production).</td>
+<td>确保门已正确关闭，并检查阀门控制。确定重复（取消 - 停止生产）。</td>
+<td>33851648</td>
+<td>33851649</td>
+</tr>
+<tr>
+<td>132234</td>
+<td>2.1162</td>
+<td>66</td>
+<td>Door locking info was not deac<br>tivated</td>
+<td>门锁信息未停用</td>
+<td>OK to repeat.</td>
+<td>确定，重复。</td>
+<td>33851904</td>
+<td>33851905</td>
+</tr>
+<tr>
+<td>132235</td>
+<td>2.1163</td>
+<td>66</td>
+<td>Door locking info was not acti<br>vated</td>
+<td>门锁信息未激活</td>
+<td>OK to repeat.</td>
+<td>确定，重复。</td>
+<td>33852160</td>
+<td>33852161</td>
+</tr>
+<tr>
+<td>132236</td>
+<td>2.1164</td>
+<td>66</td>
+<td>The door locking could not be<br>deactivated.</td>
+<td>无法解除门锁功能。</td>
+<td>Check the valve control. OK to repeat. (CANCEL - stops<br>production).</td>
+<td>检查阀门控制。确定重复。（取消 - 停止<br>生产）。</td>
+<td>33852416</td>
+<td>33852417</td>
+</tr>
+<tr>
+<td>132237</td>
+<td>2.1165</td>
+<td>64</td>
+<td>Input system initialization</td>
+<td>输入系统初始化</td>
+<td>The help task for the tray control could not be initialized.<br>Confirm the message and initialize the input system.</td>
+<td>无法初始化托盘控件的帮助任务。<br>确认消息并初始化输入系统。</td>
+<td>33852672</td>
+<td>33852673</td>
+</tr>
+<tr>
+<td>132238</td>
+<td>2.1166</td>
+<td>64</td>
+<td>Input system lift: programming<br>error</td>
+<td>输入系统升降：编程<br>错误</td>
+<td>There is no substrate magazine referenced in the current<br>substrate data for the input lift or it is incorrect.</td>
+<td>当前输入升降机的基材数据中没有引用基材盒或基材盒不正确。</td>
+<td>33852928</td>
+<td>33852929</td>
+</tr>
+<tr>
+<td>132239</td>
+<td>2.1167</td>
+<td>66</td>
+<td>The motor switch is not working<br>correctly.</td>
+<td>电机开关工作不正常。</td>
+<td>Check the electrics. OK to repeat. (CANCEL - stops produc<br>tion).</td>
+<td>检查电气设备。确定重复。（取消 - 停止生产）。</td>
+<td>33853184</td>
+<td>33853185</td>
+</tr>
+<tr>
+<td>132240</td>
+<td>2.1168</td>
+<td>66</td>
+<td>The gripper could not be closed.</td>
+<td>夹钳无法闭合。</td>
+<td>Check the compressed air connections. OK to repeat. (CAN<br>CEL - stops production).</td>
+<td>检查压缩空气连接。OK 重复。（CAN<br>CEL - 停止生产）。</td>
+<td>33853440</td>
+<td>33853441</td>
+</tr>
+<tr>
+<td>132241</td>
+<td>2.1169</td>
+<td>66</td>
+<td>Magazine clamping</td>
+<td>弹匣夹紧</td>
+<td>The clamped magazine could not be pulled to the gripper<br>stops. OK to repeat. (CANCEL - stops production).</td>
+<td>夹紧的弹匣无法拉至夹持器<br>停止。单击“确定”以重复。（取消 - 停止生产）。</td>
+<td>33853696</td>
+<td>33853697</td>
+</tr>
+<tr>
+<td>132242</td>
+<td>2.117</td>
+<td>66</td>
+<td>The magazine clamping height<br>could not be set.</td>
+<td>无法设置弹匣夹紧高度<br>。</td>
+<td>Check the distances in the Y direction. OK to repeat (CAN<br>CEL - stops production).</td>
+<td>检查 Y 方向的距离。OK 重复（CAN<br>CEL - 停止生产）。</td>
+<td>33853952</td>
+<td>33853953</td>
+</tr>
+<tr>
+<td>132243</td>
+<td>2.1171</td>
+<td>67</td>
+<td>Output system lift: program<br>ming error</td>
+<td>输出系统提升：编程错误</td>
+<td>There is no substrate magazine referenced in the current<br>substrate data for the ouput lift or it is incorrect.</td>
+<td>当前输出升降机的基材数据中没有引用基材盒或基材盒不正确。</td>
+<td>33854208</td>
+<td>33854209</td>
+</tr>
+<tr>
+<td>132244</td>
+<td>2.1172</td>
+<td>66</td>
+<td>Magazine height setting</td>
+<td>弹匣高度设定</td>
+<td>The Z axis could not be moved to the required stop position<br>for magazine height setting. OK to repeat. (CANCEL - stops<br>production).</td>
+<td>Z 轴无法移动到设置弹匣高度所需的停止位置。单击“确定”以重复。（取消 - 停止生产）。</td>
+<td>33854464</td>
+<td>33854465</td>
+</tr>
+<tr>
+<td>132245</td>
+<td>2.1173</td>
+<td>66</td>
+<td>Magazine clamping height</td>
+<td>弹匣夹紧高度</td>
+<td>The upper gripper could not be moved to its limit position<br>to set the necessary magazine clamping height. Check the<br>free distance in the Z direction for the upper gripper. OK to<br>repeat (CANCEL - stops production).</td>
+<td>上夹持器无法移动到其极限位置<br>以设置必要的弹匣夹紧高度。检查上夹持器在 Z 方向上的自由距离。单击“确定”<br>重复（取消 - 停止生产）。</td>
+<td>33854720</td>
+<td>33854721</td>
+</tr>
+<tr>
+<td>132246</td>
+<td>2.1174</td>
+<td>66</td>
+<td>Stepping motor defect Z axis</td>
+<td>步进电机缺陷Z轴</td>
+<td>The lift could not be moved in the Z direction. OK to re<br>peat. (CANCEL - stops production).</td>
+<td>升降机无法沿 Z 方向移动。单击“确定”重复。（取消 - 停止生产）。</td>
+<td>33854976</td>
+<td>33854977</td>
+</tr>
+<tr>
+<td>132247</td>
+<td>2.1175</td>
+<td>66</td>
+<td>Magazine height setting</td>
+<td>弹匣高度设定</td>
+<td>The magazine gripper could not be set to the required<br>clamping width. OK to repeat (CANCEL - stops produc<br>tion).</td>
+<td>无法将弹匣夹持器设置为所需的夹紧宽度。单击“确定”重复（取消 - 停止生产）。</td>
+<td>33855232</td>
+<td>33855233</td>
+</tr>
+<tr>
+<td>132248</td>
+<td>2.1176</td>
+<td>66</td>
+<td>Stepping motor error</td>
+<td>步进电机错误</td>
+<td>Error on initializing the Y axis stepping motor. OK to repeat<br>(CANCEL - stops production).</td>
+<td>初始化 Y 轴步进电机时出错。单击“确定”可重复<br>（取消 - 停止生产）。</td>
+<td>33855488</td>
+<td>33855489</td>
+</tr>
+<tr>
+<td>132249</td>
+<td>2.1177</td>
+<td>66</td>
+<td>Magazine height setting</td>
+<td>弹匣高度设定</td>
+<td>The Y axis could not be initialized after setting the magazine<br>clamping width. OK to repeat (CANCEL - stops production).</td>
+<td>设置弹匣夹紧宽度后，无法初始化 Y 轴。单击“确定”重复（取消 - 停止生产）。</td>
+<td>33855744</td>
+<td>33855745</td>
+</tr>
+<tr>
+<td>132250</td>
+<td>2.1178</td>
+<td>66</td>
+<td>Magazine height setting</td>
+<td>弹匣高度设定</td>
+<td>The Z axis could not be initialized after setting the magazine<br>clamping width. OK to repeat (CANCEL - stops production).</td>
+<td>设置弹匣夹紧宽度后无法初始化 Z 轴。单击“确定”重复（取消 - 停止生产）。</td>
+<td>33856000</td>
+<td>33856001</td>
+</tr>
+<tr>
+<td>132251</td>
+<td>2.1179</td>
+<td>64</td>
+<td>Substrate is still in the transfer<br>channel.</td>
+<td>底物仍在传输通道中。</td>
+<td></td>
+<td></td>
+<td>33856256</td>
+<td>33856257</td>
+</tr>
+<tr>
+<td>132252</td>
+<td>2.118</td>
+<td>66</td>
+<td>Pusher between transport sys<br>tem and input lift cannot be<br>operated</td>
+<td>运输系统和输入升降机之间的推杆无法操作</td>
+<td>OK to repeat. (CANCEL - stops the process)</td>
+<td>确定重复。（取消 - 停止该过程）</td>
+<td>33856512</td>
+<td>33856513</td>
+</tr>
+<tr>
+<td>132253</td>
+<td>2.1181</td>
+<td>66</td>
+<td>Stepping motor error Y axis</td>
+<td>步进电机误差Y轴</td>
+<td>The lift could not be moved in the Y direction. OK to re<br>peat. (CANCEL - stops production).</td>
+<td>升降机无法沿 Y 方向移动。单击“确定”重复。（取消 - 停止生产）。</td>
+<td>33856768</td>
+<td>33856769</td>
+</tr>
+<tr>
+<td>132255</td>
+<td>2.1183</td>
+<td>66</td>
+<td>Magazine clamping</td>
+<td>弹匣夹紧</td>
+<td>The clamped magazine could not be freed from the gripper<br>stops. OK to repeat (CANCEL - stops production).</td>
+<td>夹紧的弹匣无法从夹持器中释放<br>停止。确定重复（取消 - 停止生产）。</td>
+<td>33857280</td>
+<td>33857281</td>
+</tr>
+<tr>
+<td>132256</td>
+<td>2.1184</td>
+<td>66</td>
+<td>Magazine clamping</td>
+<td>弹匣夹紧</td>
+<td>The magazine clamping could not be opened. Check the<br>compressed air supply. OK to repeat. (CANCEL - stops<br>production).</td>
+<td>无法打开弹匣夹。请检查<br>压缩空气供应。单击“确定”以重复。（取消 - 停止<br>生产）。</td>
+<td>33857536</td>
+<td>33857537</td>
+</tr>
+<tr>
+<td>132257</td>
+<td>2.1185</td>
+<td>66</td>
+<td>Magazine clamping</td>
+<td>弹匣夹紧</td>
+<td>Error while moving the gripper in the Z direction (magazine<br>release). OK to repeat. (CANCEL - stops production).</td>
+<td>沿 Z 方向移动夹持器时出错（弹匣释放）。确定重复。（取消 - 停止生产）。</td>
+<td>33857792</td>
+<td>33857793</td>
+</tr>
+<tr>
+<td>132258</td>
+<td>2.1186</td>
+<td>65</td>
+<td>Magazine sensor</td>
+<td>弹匣传感器</td>
+<td>The magazine sensor is still responding after unclamping<br>the magazine. Check the sensory mechanism. OK to repeat<br>(CANCEL - stops production).</td>
+<td>松开弹匣后，弹匣传感器仍然有反应。检查传感机制。单击“确定”重复<br>（取消 - 停止生产）。</td>
+<td>33858048</td>
+<td>33858049</td>
+</tr>
+<tr>
+<td>132259</td>
+<td>2.1187</td>
+<td>66</td>
+<td>Magazine clamping</td>
+<td>弹匣夹紧</td>
+<td>The magazine has been removed from the waiting position.<br>Place a magazine at the waiting position and confirm with<br>OK (CANCEL - stops production).</td>
+<td>弹匣已从等待位置移除。<br>将弹匣放置在等待位置并按<br>OK 确认（取消 - 停止生产）。</td>
+<td>33858304</td>
+<td>33858305</td>
+</tr>
+<tr>
+<td>132260</td>
+<td>2.1188</td>
+<td>66</td>
+<td>Stepping motor error</td>
+<td>步进电机错误</td>
+<td>The Z axis could not be moved under the magazine. OK to<br>repeat (CANCEL - stops production).</td>
+<td>Z 轴无法移动到弹匣下方。确定<br>重复（取消 - 停止生产）。</td>
+<td>33858560</td>
+<td>33858561</td>
+</tr>
+<tr>
+<td>132261</td>
+<td>2.1189</td>
+<td>66</td>
+<td>No magazine could be clamped.</td>
+<td>无法夹紧弹匣。</td>
+<td>Check whether the magazine was removed from the waiting<br>position. OK to repeat (CANCEL - stops production).</td>
+<td>检查弹匣是否已从等待位置移出。确定重复（取消 - 停止生产）。</td>
+<td>33858816</td>
+<td>33858817</td>
+</tr>
+<tr>
+<td>132262</td>
+<td>2.119</td>
+<td>66</td>
+<td>Pusher at input system is<br>jammed</td>
+<td>输入系统推杆卡住</td>
+<td>OK to initialize pusher.</td>
+<td>确定以初始化推动器。</td>
+<td>33859072</td>
+<td>33859073</td>
+</tr>
+<tr>
+<td>132263</td>
+<td>2.1191</td>
+<td>68</td>
+<td>Is the component on the left<br>bonding head to be used?</td>
+<td>左边的焊接头上的元件要用吗？</td>
+<td></td>
+<td></td>
+<td>33859328</td>
+<td>33859329</td>
+</tr>
+<tr>
+<td>132264</td>
+<td>2.1192</td>
+<td>68</td>
+<td>Should the component on the<br>bonding head be placed in the<br>blow-off box?</td>
+<td>焊接头上的元件是否应放置在吹气箱中？</td>
+<td>NO - Assistant is cancelled.</td>
+<td>否-助手已取消。</td>
+<td>33859584</td>
+<td>33859585</td>
+</tr>
+<tr>
+<td>132265</td>
+<td>2.1193</td>
+<td>66</td>
+<td>Component search unsuccessful</td>
+<td>元件搜索失败</td>
+<td>Move to a different component.</td>
+<td>移至不同的组件。</td>
+<td>33859840</td>
+<td>33859841</td>
+</tr>
+<tr>
+<td>132266</td>
+<td>2.1194</td>
+<td>68</td>
+<td>Is the component on the flip<br>tool to be used?</td>
+<td>翻转工具上的组件是否可以使用？</td>
+<td></td>
+<td></td>
+<td>33860096</td>
+<td>33860097</td>
+</tr>
+<tr>
+<td>132267</td>
+<td>2.1195</td>
+<td>68</td>
+<td>Should the component on the<br>flip tool be placed in the blow<br>off box?</td>
+<td>翻转工具上的组件是否应放置在吹气箱中？</td>
+<td>NO - Assistant is cancelled.</td>
+<td>否-助手已取消。</td>
+<td>33860352</td>
+<td>33860353</td>
+</tr>
+<tr>
+<td>132269</td>
+<td>2.1197</td>
+<td>66</td>
+<td>Component already dipped</td>
+<td>组件已浸入</td>
+<td>What should be done with the component (%1) on the left<br>bonding head?</td>
+<td>左边焊接头上的元件（%1）该如何处理？</td>
+<td>33860864</td>
+<td>33860865</td>
+</tr>
+<tr>
+<td>132270</td>
+<td>2.1198</td>
+<td>66</td>
+<td>Component already dipped</td>
+<td>组件已浸入</td>
+<td>What should be done with the component (%1) on the right<br>bonding head?</td>
+<td>右侧焊接头上的元件（%1）应该怎么办？</td>
+<td>33861120</td>
+<td>33861121</td>
+</tr>
+<tr>
+<td>132271</td>
+<td>2.1199</td>
+<td>65</td>
+<td>Place new substrate magazine<br>on the input lift</td>
+<td>将新的基板料盒<br>放置在输入升降装置上</td>
+<td>OK to continue (CANCEL - lift waits for new magazines)</td>
+<td>确定继续（取消 - 升降机等待新弹匣）</td>
+<td>33861376</td>
+<td>33861377</td>
+</tr>
+<tr>
+<td>132272</td>
+<td>2.12</td>
+<td>64</td>
+<td>Input lift loading substrate<br>magazine</td>
+<td>输入升降装置装载基板<br>弹匣</td>
+<td>CAUTION: hands out!</td>
+<td>小心：把手伸出来！</td>
+<td>33861632</td>
+<td>33861633</td>
+</tr>
+<tr>
+<td>132273</td>
+<td>2.1201</td>
+<td>65</td>
+<td>Too many empty magazines on<br>input lift</td>
+<td>输入升降装置上的空弹匣太多</td>
+<td>Remove magazines. (CANCEL- lift waits until magazines<br>removed)</td>
+<td>取出弹匣。（取消 - 等待弹匣取出）</td>
+<td>33861888</td>
+<td>33861889</td>
+</tr>
+<tr>
+<td>132274</td>
+<td>2.1202</td>
+<td>64</td>
+<td>Search for &gt;Object in center of<br>picture&lt; unsuccessful.</td>
+<td>搜索&gt;图片中心的物体&lt;失败。</td>
+<td>Learn search again.</td>
+<td>重新学习搜索。</td>
+<td>33862144</td>
+<td>33862145</td>
+</tr>
+<tr>
+<td>132275</td>
+<td>2.1203</td>
+<td>68</td>
+<td>Is the correct wafer on the wafer<br>table?</td>
+<td>晶圆台上是否有正确的晶圆？</td>
+<td></td>
+<td></td>
+<td>33862400</td>
+<td>33862401</td>
+</tr>
+<tr>
+<td>132276</td>
+<td>2.1204</td>
+<td>64</td>
+<td>To load a wafer select a maga<br>zine slot or insert wafer manu<br>ally.</td>
+<td>要加载晶圆，请选择弹匣槽或手动插入晶圆。</td>
+<td></td>
+<td></td>
+<td>33862656</td>
+<td>33862657</td>
+</tr>
+<tr>
+<td>132277</td>
+<td>2.1205</td>
+<td>68</td>
+<td>Place wafer manually onto wafer<br>table.</td>
+<td>手动将晶圆放置到晶圆台上。</td>
+<td></td>
+<td></td>
+<td>33862912</td>
+<td>33862913</td>
+</tr>
+<tr>
+<td>132278</td>
+<td>2.1206</td>
+<td>64</td>
+<td>Attach BMC tool to right bond<br>ing head.</td>
+<td>将 BMC 工具安装到右焊接头上。</td>
+<td></td>
+<td></td>
+<td>33863168</td>
+<td>33863169</td>
+</tr>
+<tr>
+<td>132279</td>
+<td>2.1207</td>
+<td>66</td>
+<td>Component carrier error</td>
+<td>分量载波错误</td>
+<td>Limit for component error searches exceeded. Row: %1<br>Column: %2 Select option and confirm.</td>
+<td>超出组件错误搜索限制。行：%1<br>列：%2 选择选项并确认。</td>
+<td>33863424</td>
+<td>33863425</td>
+</tr>
+<tr>
+<td>132280</td>
+<td>2.1208</td>
+<td>66</td>
+<td>Component carrier error</td>
+<td>分量载波错误</td>
+<td>Component with known position cannot be searched for<br>outside the wafer. Row: %1 Column: %2 Select option and<br>confirm.</td>
+<td>无法在晶圆外搜索已知位置的元件。行：%1 列：%2 选择选项并<br>确认。</td>
+<td>33863680</td>
+<td>33863681</td>
+</tr>
+<tr>
+<td>132281</td>
+<td>2.1209</td>
+<td>66</td>
+<td>Component carrier error</td>
+<td>分量载波错误</td>
+<td>Component with known position cannot be reached. Row:<br>%1 Column: %2 Select option and confirm.</td>
+<td>无法到达已知位置的组件。行：<br>%1 列：%2 选择选项并确认。</td>
+<td>33863936</td>
+<td>33863937</td>
+</tr>
+<tr>
+<td>132282</td>
+<td>2.121</td>
+<td>66</td>
+<td>Component carrier error</td>
+<td>分量载波错误</td>
+<td>Component with known position cannot be found. Row: %1<br>Column: %2 Select option and confirm.</td>
+<td>无法找到已知位置的组件。行：%1<br>列：%2 选择选项并确认。</td>
+<td>33864192</td>
+<td>33864193</td>
+</tr>
+<tr>
+<td>132283</td>
+<td>2.1211</td>
+<td>68</td>
+<td>Eject new component?</td>
+<td>弹出新组件？</td>
+<td>No component was found on bonding head. YES - a new<br>component is ejected NO - continues programming.</td>
+<td>焊接头上未发现任何元件。是 - 弹出新元件<br>否 - 继续编程。</td>
+<td>33864448</td>
+<td>33864449</td>
+</tr>
+<tr>
+<td>132284</td>
+<td>2.1212</td>
+<td>68</td>
+<td>Retry component transfer?</td>
+<td>重试组件传输？</td>
+<td>Component transfer was unsuccessful. YES - retry NO ends<br>the Assistant.</td>
+<td>组件传输失败。是 - 重试否结束<br>助手。</td>
+<td>33864704</td>
+<td>33864705</td>
+</tr>
+<tr>
+<td>132285</td>
+<td>2.1213</td>
+<td>66</td>
+<td>Door at input lift is open</td>
+<td>输入升降机的门已打开</td>
+<td>Close door. OK to continue.</td>
+<td>关上门。确定继续。</td>
+<td>33864960</td>
+<td>33864961</td>
+</tr>
+<tr>
+<td>132286</td>
+<td>2.1214</td>
+<td>66</td>
+<td>Door at output lift is open</td>
+<td>输出升降机处的门已打开</td>
+<td>Close door. OK to continue.</td>
+<td>关上门。确定继续。</td>
+<td>33865216</td>
+<td>33865217</td>
+</tr>
+<tr>
+<td>132287</td>
+<td>2.1215</td>
+<td>66</td>
+<td>Substrate blocking input lift</td>
+<td>基板阻挡输入提升</td>
+<td>Remove substrate and repeat process with OK.</td>
+<td>移除基底并重复该过程即可。</td>
+<td>33865472</td>
+<td>33865473</td>
+</tr>
+<tr>
+<td>132288</td>
+<td>2.1216</td>
+<td>66</td>
+<td>Substrate blocking output lift</td>
+<td>基板阻塞输出提升</td>
+<td>Remove substrate and repeat process with OK.</td>
+<td>移除基底并重复该过程即可。</td>
+<td>33865728</td>
+<td>33865729</td>
+</tr>
+<tr>
+<td>132289</td>
+<td>2.1217</td>
+<td>66</td>
+<td>Input lift magazine clamping<br>could not be closed</td>
+<td>输入升降弹匣夹紧装置<br>无法关闭</td>
+<td>OK to repeat process.</td>
+<td>确定，重复此过程。</td>
+<td>33865984</td>
+<td>33865985</td>
+</tr>
+<tr>
+<td>132290</td>
+<td>2.1218</td>
+<td>66</td>
+<td>Output lift magazine clamping<br>could not be closed</td>
+<td>输出升降弹匣夹紧装置<br>无法关闭</td>
+<td>OK to repeat process.</td>
+<td>确定，重复此过程。</td>
+<td>33866240</td>
+<td>33866241</td>
+</tr>
+<tr>
+<td>132291</td>
+<td>2.1219</td>
+<td>66</td>
+<td>Input lift magazine unlocking</td>
+<td>输入升降弹匣解锁</td>
+<td>The substrate locking of the magazine in the input lift could<br>not be disengaged. Check and try again. OK to repeat<br>(CANCEL - the transport system must be re-initialized).</td>
+<td>无法解除输入升降机中弹匣的基板锁定。检查并重试。单击“确定”以重复<br>（取消 - 必须重新初始化传输系统）。</td>
+<td>33866496</td>
+<td>33866497</td>
+</tr>
+<tr>
+<td>132292</td>
+<td>2.122</td>
+<td>66</td>
+<td>Output lift magazine unlocking</td>
+<td>输出升降弹匣解锁</td>
+<td>The substrate locking of the magazine in the output lift<br>could not be diseng</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>（原文为 413907 字符的超大表格，此处截断，完整数据请在思源查看：/Datacon 8800/报警处理/报警代码）</p>
+</blockquote>
+<h2 id="原笔记截图思源同步"><a class="markdownIt-Anchor" href="#原笔记截图思源同步"></a> 原笔记截图（思源同步）</h2>
+<p><img lazyload="" alt="image-20241221072301-2tvq7ef" data-src="/images/posts/8800%E6%8A%A5%E8%AD%A6%E4%BB%A3%E7%A0%81%E5%A4%A7%E5%85%A8/image-20241221072301-2tvq7ef.jpg"><br>
+<img lazyload="" alt="image-20261013163555-1b702du" data-src="/images/posts/8800%E6%8A%A5%E8%AD%A6%E4%BB%A3%E7%A0%81%E5%A4%A7%E5%85%A8/image-20261013163555-1b702du.png"><br>
+<img lazyload="" alt="image-20261013163633-tli4o4l" data-src="/images/posts/8800%E6%8A%A5%E8%AD%A6%E4%BB%A3%E7%A0%81%E5%A4%A7%E5%85%A8/image-20261013163633-tli4o4l.png"><br>
+<img lazyload="" alt="image-20261013163656-ylsm2bn" data-src="/images/posts/8800%E6%8A%A5%E8%AD%A6%E4%BB%A3%E7%A0%81%E5%A4%A7%E5%85%A8/image-20261013163656-ylsm2bn.png"></p>
+<h2 id="相关笔记"><a class="markdownIt-Anchor" href="#相关笔记"></a> 相关笔记</h2>
+<ul>
+<li>8800报警解释 —— 代码大全查编号，报警解释讲成因</li>
+<li>8800查看log解释 —— 报警定位需结合 log 判读</li>
+</ul>
+
+                    
+                </div>
+
+                
+
+                <div class="post-bottom-tags-and-share border-box">
+                    <div>
+                        
+                            <ul class="post-tags-box border-box">
+                                
+                                    <li class="tag-item border-box">
+                                        <i class="icon fas fa-hashtag"></i>&nbsp;<a href="/tags/datacon8800/">datacon8800</a>
+                                    </li>
+                                
+                                    <li class="tag-item border-box">
+                                        <i class="icon fas fa-hashtag"></i>&nbsp;<a href="/tags/%E6%8A%A5%E8%AD%A6%E4%BB%A3%E7%A0%81/">报警代码</a>
+                                    </li>
+                                
+                                    <li class="tag-item border-box">
+                                        <i class="icon fas fa-hashtag"></i>&nbsp;<a href="/tags/%E4%B8%AD%E8%8B%B1%E5%AF%B9%E7%85%A7/">中英对照</a>
+                                    </li>
+                                
+                                    <li class="tag-item border-box">
+                                        <i class="icon fas fa-hashtag"></i>&nbsp;<a href="/tags/%E9%80%9F%E6%9F%A5/">速查</a>
+                                    </li>
+                                
+                            </ul>
+                        
+                    </div>
+                    <div>
+                        
+                    </div>
+                </div>
+
+                
+
+                
+                    <div class="post-nav border-box">
+                        
+                            <div class="prev-post">
+                                <a class="prev"
+                                   rel="prev"
+                                   href="/2026/11/17/8800%E5%A4%84%E7%90%86tool%E4%B8%8Eflux%E5%88%B0%E6%9C%9F/"
+                                   title="8800处理tool与flux到期"
+                                >
+                                    <span class="left arrow-icon flex-center">
+                                        <i class="fas fa-chevron-left"></i>
+                                    </span>
+                                    <span class="title flex-center">
+                                        <span class="post-nav-title-item text-ellipsis">8800处理tool与flux到期</span>
+                                        <span class="post-nav-item">上一篇</span>
+                                    </span>
+                                </a>
+                            </div>
+                        
+                        
+                            <div class="next-post">
+                                <a class="next"
+                                   rel="next"
+                                   href="/2026/11/17/8800%E5%B8%B8%E8%A7%84%E6%8A%A5%E8%AD%A6%E8%A7%A3%E7%AD%94/"
+                                   title="8800常规报警解答"
+                                >
+                                    <span class="title flex-center">
+                                        <span class="post-nav-title-item text-ellipsis">8800常规报警解答</span>
+                                        <span class="post-nav-item">下一篇</span>
+                                    </span>
+                                    <span class="right arrow-icon flex-center">
+                                        <i class="fas fa-chevron-right"></i>
+                                    </span>
+                                </a>
+                            </div>
+                        
+                    </div>
+                
+
+                
+                    
+
+
+
+
+
+
+                
+            </div>
+        </div>
+
+        
+            <div class="pc-post-toc left-toc">
+                <div class="post-toc-wrap border-box">
+    <div class="post-toc border-box">
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#8800%E6%8A%A5%E8%AD%A6%E4%BB%A3%E7%A0%81%E5%A4%A7%E5%85%A8"><span class="nav-number">1.</span> <span class="nav-text"> 8800报警代码大全</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8E%9F%E7%AC%94%E8%AE%B0%E6%88%AA%E5%9B%BE%E6%80%9D%E6%BA%90%E5%90%8C%E6%AD%A5"><span class="nav-number">1.1.</span> <span class="nav-text"> 原笔记截图（思源同步）</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9B%B8%E5%85%B3%E7%AC%94%E8%AE%B0"><span class="nav-number">1.2.</span> <span class="nav-text"> 相关笔记</span></a></li></ol></li></ol>
+    </div>
+</div>
+
+            </div>
+        
+    </div>
+</div>
+
+
+                
+            </div>
+        </div>
+
+        <div class="page-main-content-bottom border-box">
+            
+<footer class="footer border-box">
+    <div class="copyright-info info-item">
+    &copy;&nbsp;<span>2020</span>&nbsp;-&nbsp;2026
+    
+            &nbsp;<i class="fas fa-heart icon-animate"></i>&nbsp;&nbsp;<a href="/">zoyo</a>
+        
+    </div>
+
+    <div class="theme-info info-item">
+        由&nbsp;<a target="_blank" href="https://hexo.io">Hexo</a>&nbsp;驱动&nbsp;&&nbsp;主题&nbsp;<a class="keep-version" target="_blank" href="https://github.com/XPoet/hexo-theme-keep">Keep</a>
+    </div>
+
+    
+        
+        <div class="deploy-info info-item">
+            
+            本站由 <span class="tooltip" data-tooltip-content="GitHub Pages"><img src="/images/brands/github.png"></span> 提供部署服务
+            
+        </div>
+    
+
+    
+        <div class="count-info info-item">
+            
+                <span class="count-item border-box word">
+                    <span class="item-type border-box">总字数</span>
+                    <span class="item-value border-box word">68.4k</span>
+                </span>
+            
+
+            
+                <span class="count-item border-box uv">
+                    <span class="item-type border-box">访客数</span>
+                    <span class="item-value border-box uv" id="busuanzi_value_site_uv"></span>
+                </span>
+            
+
+            
+        </div>
+    
+
+    
+</footer>
+
+        </div>
+    </div>
+
+    <!-- post tools -->
+    
+        <div class="post-tools left-toc">
+            <div class="post-tools-container border-box">
+    <ul class="post-tools-list border-box">
+        <!-- PC encrypt again -->
+        
+
+        <!-- PC TOC show toggle -->
+        
+            <li class="tools-item flex-center toggle-show-toc">
+                <i class="fas fa-list"></i>
+            </li>
+        
+
+        <!-- PC go comment -->
+        
+
+        <!-- PC full screen -->
+        <li class="tools-item flex-center full-screen">
+            <i class="fa-solid fa-expand"></i>
+        </li>
+    </ul>
+</div>
+
+        </div>
+    
+
+    <!-- side tools -->
+    <div class="side-tools">
+        <div class="side-tools-container border-box ">
+    <ul class="side-tools-list side-tools-show-handle border-box">
+        <li class="tools-item tool-font-adjust-plus flex-center">
+            <i class="fas fa-search-plus"></i>
+        </li>
+
+        <li class="tools-item tool-font-adjust-minus flex-center">
+            <i class="fas fa-search-minus"></i>
+        </li>
+
+        <!-- toggle mode -->
+        
+            <li class="tools-item tool-toggle-theme-mode flex-center">
+                <i class="fas fa-moon"></i>
+            </li>
+        
+
+        <!-- rss -->
+        
+            <li class="tools-item rss flex-center">
+                <a class="flex-center"
+                   href="/atom.xml"
+                   target="_blank"
+                >
+                    <i class="fas fa-rss"></i>
+                </a>
+            </li>
+        
+
+        <!-- to bottom -->
+        <li class="tools-item tool-scroll-to-bottom flex-center">
+            <i class="fas fa-arrow-down"></i>
+        </li>
+    </ul>
+
+    <ul class="exposed-tools-list border-box">
+        
+            <li class="tools-item toggle-show-toc-tablet flex-center">
+                <i class="fas fa-list"></i>
+            </li>
+        
+
+        
+
+        <li class="tools-item tool-toggle-show flex-center">
+            <i class="fas fa-cog fa-spin"></i>
+        </li>
+
+        <li class="tools-item tool-scroll-to-top flex-center show-arrow">
+            <i class="arrow fas fa-arrow-up"></i>
+            <span class="percent"></span>
+        </li>
+    </ul>
+</div>
+
+    </div>
+
+    <!-- image mask -->
+    <div class="zoom-in-image-mask">
+    <img class="zoom-in-image">
+</div>
+
+
+    <!-- local search -->
+    
+        <div class="search-pop-overlay">
+    <div class="popup search-popup">
+        <div class="search-header">
+          <span class="search-input-field-pre">
+            <i class="fas fa-keyboard"></i>
+          </span>
+            <div class="search-input-container">
+                <input autocomplete="off"
+                       autocorrect="off"
+                       autocapitalize="off"
+                       placeholder="搜索..."
+                       spellcheck="false"
+                       type="search"
+                       class="search-input"
+                >
+            </div>
+            <span class="close-popup-btn">
+                <i class="fas fa-times"></i>
+            </span>
+        </div>
+        <div id="search-result">
+            <div id="no-result">
+                <i class="fas fa-spinner fa-pulse fa-5x fa-fw"></i>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+
+    <!-- tablet toc -->
+    
+        <div class="tablet-post-toc-mask">
+            <div class="tablet-post-toc">
+                <div class="post-toc-wrap border-box">
+    <div class="post-toc border-box">
+        <ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#8800%E6%8A%A5%E8%AD%A6%E4%BB%A3%E7%A0%81%E5%A4%A7%E5%85%A8"><span class="nav-number">1.</span> <span class="nav-text"> 8800报警代码大全</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%8E%9F%E7%AC%94%E8%AE%B0%E6%88%AA%E5%9B%BE%E6%80%9D%E6%BA%90%E5%90%8C%E6%AD%A5"><span class="nav-number">1.1.</span> <span class="nav-text"> 原笔记截图（思源同步）</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%9B%B8%E5%85%B3%E7%AC%94%E8%AE%B0"><span class="nav-number">1.2.</span> <span class="nav-text"> 相关笔记</span></a></li></ol></li></ol>
+    </div>
+</div>
+
+            </div>
+        </div>
+    
+</main>
+
+
+
+
+
+<!-- common js -->
+
+<script src="/js/utils.js"></script>
+
+<script src="/js/header-shrink.js"></script>
+
+<script src="/js/back2top.js"></script>
+
+<script src="/js/toggle-theme.js"></script>
+
+<script src="/js/code-block.js"></script>
+
+<script src="/js/main.js"></script>
+
+<script src="/js/libs/anime.min.js"></script>
+
+
+<!-- local search -->
+
+    
+<script src="/js/local-search.js"></script>
+
+
+
+<!-- lazyload -->
+
+    
+<script src="/js/lazyload.js"></script>
+
+
+
+<div class="pjax">
+    <!-- home page -->
+    
+
+    <!-- post page -->
+    
+        <!-- post-helper -->
+        
+<script src="/js/post/post-helper.js"></script>
+
+
+        <!-- toc -->
+        
+            
+<script src="/js/post/toc.js"></script>
+
+        
+
+        <!-- copyright-info -->
+        
+
+        <!-- share -->
+        
+    
+
+    <!-- categories page -->
+    
+
+    <!-- links page -->
+    
+
+    <!-- photos page -->
+    
+
+    <!-- tools page -->
+    
+</div>
+
+<!-- mermaid -->
+
+    
+<script src="//cdn.jsdelivr.net/npm/mermaid@10.5.0/dist/mermaid.min.js"></script>
+
+    <script data-pjax>
+      if (window.mermaid) {
+        mermaid.init()
+      }
+    </script>
+
+
+
+
+
+
+<!-- pjax -->
+
+    
+<script src="/js/libs/pjax.min.js"></script>
+
+<script>
+    window.addEventListener('DOMContentLoaded', () => {
+        window.pjax = new Pjax({
+            selectors: [
+                'head title',
+                '.page-container',
+                '.pjax'
+            ],
+            history: true,
+            debug: false,
+            cacheBust: false,
+            timeout: 0,
+            analytics: false,
+            currentUrlFullReload: false,
+            scrollRestoration: false,
+        });
+
+        document.addEventListener('pjax:send', () => {
+            KEEP.utils.pjaxProgressBarStart()
+        });
+
+        document.addEventListener('pjax:complete', () => {
+            KEEP.utils.pjaxProgressBarEnd()
+            window.pjax.executeScripts(document.querySelectorAll('script[data-pjax], .pjax script'))
+            KEEP.initExecute()
+        });
+    });
+</script>
+
+
+
+
+</body>
+</html>
